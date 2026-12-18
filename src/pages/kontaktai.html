@@ -1,0 +1,61 @@
+<!--meta {"title": "Kontaktai – VT Statyba", "description": "UAB „VT statyba“, Dzūkų g. 6-3, Vilnius. Tel. (8 5) 215 1993, +370 673 65489, info@vtstatyba.lt. Rekvizitai ir užklausos forma.", "page": "kontaktai", "bodyclass": "has-hero"}-->
+
+<section class="phero on-dark" style="min-height:clamp(460px,64vh,640px)">
+  <div class="phero__media" data-phero>{{img:vilnius}}</div>
+  <div class="wrap phero__in">
+    <nav class="crumbs" aria-label="Kelias"><a href="index.html">Pradžia</a>{{i:caret-right}}<span>Kontaktai</span></nav>
+    <h1 class="h1" data-split>Susisiekite <em>su mumis</em></h1>
+    <p class="lead" data-rv>Biuras Vilniuje, objektai visoje Lietuvoje. Aprašykite darbus – operatyviai įvertinsime poreikius ir pateiksime pasiūlymą.</p>
+  </div>
+  <span class="phero__ghost" aria-hidden="true">Kontaktai</span>
+</section>
+
+<!-- XStore: Contact Info / Icon Box x3 -->
+<section class="sec" style="padding-bottom:0">
+  <div class="wrap cgrid">
+    <a class="cc" href="tel:{{phone_office_href}}" data-rv>{{i:phone}}<small>Biuras</small><strong>{{phone_office}}</strong><span>Tel. ir faks.</span></a>
+    <a class="cc" href="mailto:{{email}}" data-rv style="--d:.06s">{{i:envelope-simple}}<small>El. paštas</small><strong>{{email}}</strong><span>Užklausos ir dokumentai</span></a>
+    <a class="cc" href="{{map}}" target="_blank" rel="noopener" data-rv style="--d:.12s">{{i:map-pin}}<small>Adresas</small><strong>{{address}}</strong><span>{{zip}} · atidaryti žemėlapyje</span></a>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="shead shead--row">
+      <div>
+        <span class="eyebrow" data-rv>Kontaktai</span>
+        <h2 class="h2" data-split>Kam <em>skambinti</em></h2>
+      </div>
+    </div>
+    <div class="ppls">
+{{gen:people}}
+    </div>
+  </div>
+</section>
+
+<section class="sec pt0" id="forma">
+  <div class="wrap two">
+    <div style="display:grid;gap:30px">
+      <div class="box" data-rv>
+        <span class="eyebrow">Rekvizitai</span>
+        <h2 class="h3" style="margin:14px 0 20px">{{legal}}</h2>
+        <dl class="req">
+          <div class="req__r"><dt>Įmonės kodas</dt><dd>{{code}}</dd><button class="req__cp" type="button" data-copy="{{code}}">{{i:copy}}Kopijuoti</button></div>
+          <div class="req__r"><dt>PVM kodas</dt><dd>{{vat}}</dd><button class="req__cp" type="button" data-copy="{{vat}}">{{i:copy}}Kopijuoti</button></div>
+          <div class="req__r"><dt>Adresas</dt><dd>{{address}}, <span class="nobr">{{zip}}</span></dd><button class="req__cp" type="button" data-copy="{{address}}, {{zip}}">{{i:copy}}Kopijuoti</button></div>
+          <div class="req__r"><dt>Tel. ir faks.</dt><dd>{{phone_office}}</dd><button class="req__cp" type="button" data-copy="{{phone_office}}">{{i:copy}}Kopijuoti</button></div>
+        </dl>
+      </div>
+      <a class="cmap" href="{{map}}" target="_blank" rel="noopener" data-rv data-cursor="Žemėlapis">
+        {{img:vilnius sm}}
+        <strong>Dzūkų g. 6-3, Vilnius</strong><small class="cmap__note">Biuras Naujininkuose · nuotrauka iliustracinė</small>
+        <span>Atidaryti „Google“ žemėlapyje {{i:arrow-up-right}}</span>
+      </a>
+    </div>
+    <div class="box" data-rv>
+      <span class="eyebrow">Užklausa</span>
+      <h2 class="h2" style="margin:16px 0 26px;font-size:clamp(2rem,3.4vw,3.2rem)">Aprašykite <em>objektą</em></h2>
+      {{gen:form main}}
+    </div>
+  </div>
+</section>

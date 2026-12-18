@@ -1,0 +1,795 @@
+{
+  "company": {
+    "brand": "VT Statyba",
+    "legal": "UAB „VT statyba“",
+    "code": "301053724",
+    "vat": "LT100003441719",
+    "address": "Dzūkų g. 6-3, Vilnius",
+    "zip": "LT-02163",
+    "phone_office": "+370 5 215 1993",
+    "phone_office_href": "+37052151993",
+    "phone": "+370 673 65489",
+    "phone_href": "+37067365489",
+    "email": "info@vtstatyba.lt",
+    "founded": "2007",
+    "years": "19",
+    "map": "https://www.google.com/maps/search/?api=1&query=Dz%C5%AB%C5%B3+g.+6%2C+Vilnius"
+  },
+  "nav": [
+    {
+      "href": "index.html",
+      "label": "Pradžia",
+      "key": "index"
+    },
+    {
+      "href": "apie-mus.html",
+      "label": "Apie mus",
+      "key": "apie-mus",
+      "sub": [
+        {
+          "href": "apie-mus.html#poziuris",
+          "label": "Mūsų požiūris"
+        },
+        {
+          "href": "apie-mus.html#kodel-mes",
+          "label": "Kodėl VT Statyba?"
+        },
+        {
+          "href": "apie-mus.html#atestatai",
+          "label": "Atestatai ir sertifikatai"
+        }
+      ]
+    },
+    {
+      "href": "paslaugos.html",
+      "label": "Paslaugos",
+      "key": "paslaugos",
+      "mega": true
+    },
+    {
+      "href": "projektai.html",
+      "label": "Projektai",
+      "key": "projektai",
+      "sub": [
+        {
+          "href": "projektai.html?b=igyvendinami",
+          "label": "Įgyvendinami"
+        },
+        {
+          "href": "projektai.html?b=igyvendinti",
+          "label": "Įgyvendinti"
+        }
+      ]
+    },
+    {
+      "href": "naujienos.html",
+      "label": "Naujienos",
+      "key": "naujienos"
+    },
+    {
+      "href": "kontaktai.html",
+      "label": "Kontaktai",
+      "key": "kontaktai"
+    }
+  ],
+  "services": [
+    {
+      "slug": "slepetuves",
+      "n": "01",
+      "icon": "vault",
+      "video": "svc-slepetuves",
+      "photo": "bunkeris-durys",
+      "name": "Bunkeriai, priedangos, slėptuvės",
+      "short": "Slėptuvės",
+      "href": "slepetuves.html",
+      "badge": "Nauja",
+      "lead": "Projektuojame, statome ir visiškai įrengiame požeminius bei antžeminius bunkerius, slėptuves ir priedangas.",
+      "items": [
+        "Privatiems asmenims: saugios priedangos prie gyvenamųjų namų ar sodybų",
+        "Komerciniam sektoriui: slėptuvės įmonių darbuotojų apsaugai",
+        "Valstybiniams subjektams: priedangos darželiams, mokykloms ir kritinės infrastruktūros objektams pagal STR reikalavimus"
+      ]
+    },
+    {
+      "slug": "projektavimas",
+      "n": "02",
+      "icon": "compass-tool",
+      "video": "svc-projektavimas",
+      "photo": "apie-planai",
+      "name": "Projektavimas",
+      "short": "Projektavimas",
+      "lead": "Nuo sklypo sutvarkymo plano iki statinio konstrukcijų, inžinerinių sistemų ir statybos skaičiuojamosios kainos.",
+      "items": [
+        "sklypo arba sklypo sutvarkymo plano parengimas",
+        "statinių architektūros ir konstrukcijų techninių ir darbo projektų paruošimas",
+        "gamybos (paslaugų) technologijų planavimas",
+        "susisiekimo komunikacijų projektavimas",
+        "šilumos gamybos (iki 10 MW) ir tiekimo projekto parengimas",
+        "šildymo, vėdinimo ir oro kondicionavimo projektavimas",
+        "elektrotechnikos (iki 400 kV įtampos), elektroninių ryšių (telekomunikacijų) projektavimas",
+        "apsauginės signalizacijos, gaisrinės signalizacijos, automatizacijos, aplinkos apsaugos projektavimo darbai",
+        "pasirengimo statybai ir statybos darbų organizavimo planų parengimas",
+        "statybos skaičiuojamosios kainos nustatymo plano sudarymas",
+        "ekonominio įvertinimo projekto paruošimas"
+      ],
+      "label": "Projektavimo darbai:"
+    },
+    {
+      "slug": "bendrieji-statybos-darbai",
+      "n": "03",
+      "icon": "hammer",
+      "video": "svc-bendrieji",
+      "photo": "betonas-armatura",
+      "name": "Bendrieji statybos darbai",
+      "short": "Bendrieji darbai",
+      "lead": "Žemės darbai, gelžbetonio, metalo, mūro ir medžio konstrukcijos, stogai ir apdaila, kultūros paveldo objektų tvarkyba.",
+      "items": [
+        "žemės darbų vykdymas ir statybvietės įrengimo darbai",
+        "statybinių konstrukcijų (gelžbetonio, betono, metalo, mūro, medžio) statyba ir montavimas, stogų dengimas, apdailos darbai",
+        "tvarkomieji statybos darbai",
+        "mažaaukščių būstų, viešosios paskirties, gamybinių ir žemės ūkio statinių bendrieji statybos darbai",
+        "kultūros paveldo objektų restauravimo, rekonstravimo, tvarkymo darbai",
+        "inžinerinių tinklų įrengimas",
+        "įvairių įrenginių paleidimas ir derinimas",
+        "generalinės rangos, subrangos darbų planavimo, organizavimo, valdymo, koordinavimo ir kontroliavimo paslaugų teikimas",
+        "statybos metu naudojamų medžiagų ir įrenginių kokybės, nurodytos dokumentuose, tikrinimas pagal statinio projekto technines specifikacijas",
+        "garantinės ir pogarantinės priežiūros teikimas"
+      ],
+      "label": "Darbų sritys:"
+    },
+    {
+      "slug": "specialieji-statybos-darbai",
+      "n": "04",
+      "icon": "pipe",
+      "video": "svc-specialieji",
+      "photo": "bunkeris-vedinimas",
+      "name": "Specialieji statybos darbai",
+      "short": "Specialieji darbai",
+      "lead": "Vandentiekis ir nuotekos, šilumos gamyba iki 10 MW, šildymas, vėdinimas, kondicionavimas, elektrotechnika ir signalizacija.",
+      "items": [
+        "vidaus ir išorės vandentiekio bei nuotekų šalinimo sistemų įrengimas, šilumos gamybos (iki 10 MW galios) ir tiekimo, pastatų šildymo, vėdinimo ir oro kondicionavimo sistemų įrengimas",
+        "elektrotechnikos darbų atlikimas (iki 400 kV įtampos), nuotolinio ryšio (telekomunikacijų), automatizavimo, apsauginės ir gaisrinės signalizacijos įrengimas"
+      ],
+      "label": "Darbų sritys:"
+    },
+    {
+      "slug": "genrangos-paslaugos",
+      "n": "05",
+      "icon": "handshake",
+      "video": "svc-genranga",
+      "photo": "apie-inzinieriai",
+      "name": "Generalinės rangos paslaugos",
+      "short": "Generalinė ranga",
+      "lead": "Atstovaujame užsakovui, kontroliuojame kokybę, kiekius ir terminus, organizuojame pirkimus ir sutartis.",
+      "items": [
+        "atstovaujame užsakovui susitikimuose su rangovais, architektais, valstybinėmis institucijomis",
+        "vykdome kokybės, kiekių, terminų kontrolę, sudarome rangos darbų grafikus",
+        "organizuojame statybos rangos darbų pirkimo konkursus, derybas, rengiame techninius projektus",
+        "koordinuojame techninių projektų rengėjus",
+        "parengiame statybos rangos darbų sutartis, kontroliuojame sutarties sąlygų laikymąsi",
+        "konsultuojame statybos aikštelės parengimo statybai ir aprūpinimo energetiniais ištekliais klausimais"
+      ],
+      "label": "Ką darome:"
+    },
+    {
+      "slug": "technine-prieziura",
+      "n": "06",
+      "icon": "magnifying-glass",
+      "video": "svc-prieziura",
+      "photo": "sertifikatai",
+      "name": "Techninė priežiūra",
+      "short": "Techninė priežiūra",
+      "lead": "Statybos techninė priežiūra: tikriname, ar darbai atliekami pagal projektą, normas ir sutartas sąlygas.",
+      "todo": true,
+      "items": [
+        "darbų atitikties statinio projektui ir normatyviniams dokumentams kontrolė",
+        "statybos produktų ir medžiagų kokybės tikrinimas",
+        "paslėptų darbų ir konstrukcijų patikra",
+        "dalyvavimas statybos užbaigimo procedūroje"
+      ],
+      "label": "Priežiūros sritys:"
+    },
+    {
+      "slug": "saugos-koordinavimas",
+      "n": "07",
+      "icon": "hard-hat",
+      "video": "svc-sauga",
+      "photo": "apie-objektas",
+      "name": "Statinio statybos saugos ir sveikatos darbe koordinavimas",
+      "short": "Saugos koordinavimas",
+      "lead": "Koordinatorius privalomas, kai statinį projektuojant arba statant dalyvauja daugiau negu vienas rangovas.",
+      "intro": "Statytojas (užsakovas) arba statinio projekto valdytojas privalo paskirti statinio statybos saugos ir sveikatos darbe koordinatorių, jei statinį projektuojant arba statant dalyvauja daugiau negu vienas rangovas. Koordinatorius statybos metu koordinuoja ir kontroliuoja, kaip įgyvendinami norminiuose teisės aktuose nustatyti darbuotojų saugos ir sveikatos reikalavimai.",
+      "items": [
+        "dalyvauja rengiant statybos darbų technologijos projektus ir nustato konkrečias priemones, užtikrinančias darbuotojų saugą ir sveikatą statinio statybos metu",
+        "koordinuoja ir kontroliuoja rizikos prevenciją, sprendžia techninius ir organizacinius klausimus, ypač darbo zonoje atliekant skirtingus darbus vienu metu arba vieną po kito",
+        "įvertina darbų (darbų etapų) trukmę, kad ji nekeltų pavojaus darbuotojų saugai ir sveikatai",
+        "koordinuoja rangovo ir subrangovų veiklą, kad jie įgyvendintų projekte numatytas priemones",
+        "atsižvelgdamas į darbų eigą ir pokyčius, koreguoja saugos ir sveikatos prevencines priemones",
+        "organizuoja rangovo ir subrangovų bendradarbiavimą ir keitimąsi informacija apie nelaimingų atsitikimų ir profesinių ligų prevenciją",
+        "dalyvauja statybvietėje rengiamuose saugos pasitarimuose"
+      ],
+      "label": "Koordinatoriaus funkcijos:"
+    },
+    {
+      "slug": "inzinerines-paslaugos",
+      "n": "08",
+      "icon": "lightning",
+      "video": "svc-inzinerines",
+      "photo": "bunkeris-vedinimas",
+      "name": "Inžinerinės paslaugos",
+      "short": "Inžinerinės paslaugos",
+      "lead": "Elektros tinklų ir įrenginių iki 10 kV eksploatavimas ir statybinės dalies remontas.",
+      "items": [
+        "elektros tinklo ir įrenginių iki 10 kV įtampos eksploatavimo darbai",
+        "elektros tinklo iki 10 kV įtampos statybinės dalies remonto darbai",
+        "elektros tinklo ir įrenginių iki 1000 V eksploatavimo darbai",
+        "elektros instaliacijos iki 1000 V eksploatavimo darbai"
+      ],
+      "label": "Darbų sritys:"
+    },
+    {
+      "slug": "energinio-naudingumo-sertifikavimas",
+      "n": "09",
+      "icon": "thermometer-hot",
+      "video": "svc-energinis",
+      "photo": "prj-daugiabutis",
+      "name": "Energinio naudingumo sertifikavimas",
+      "short": "Energinis naudingumas",
+      "lead": "Nustatome pastato skaičiuojamąjį energijos sunaudojimą, priskiriame klasę nuo A++ iki G ir išduodame sertifikatą.",
+      "intro": "Pastato (statinio ar jo dalies) energinio naudingumo sertifikavimas – tai procesas, kurio metu nustatomas pastato skaičiuojamasis energijos sunaudojimas, įvertinamas energinis naudingumas, pastatas priskiriamas energinio naudingumo klasei ir išduodamas sertifikatas. Pastatai skirstomi į 9 klases: A++, A+, A, B, C, D, E, F, G. Aukščiausia A++ klasė nurodo energijos beveik nevartojantį pastatą.",
+      "items": [
+        "projektuojant naujus statinius",
+        "tvirtinant nekilnojamojo turto pirkimo ir pardavimo sandorius",
+        "užbaigiant statybą (statybos užbaigimo procedūrai)",
+        "valdant ar eksploatuojant didesnius nei 500 m² pastatus"
+      ],
+      "label": "Sertifikavimas atliekamas:"
+    }
+  ],
+  "categories": [
+    {
+      "key": "svietimas",
+      "label": "Švietimas"
+    },
+    {
+      "key": "sveikata",
+      "label": "Sveikatos priežiūra"
+    },
+    {
+      "key": "gyvenamieji",
+      "label": "Gyvenamieji pastatai"
+    },
+    {
+      "key": "valstybe",
+      "label": "Valstybė ir gynyba"
+    },
+    {
+      "key": "infrastruktura",
+      "label": "Infrastruktūra ir pramonė"
+    },
+    {
+      "key": "kultura",
+      "label": "Kultūra ir paveldas"
+    }
+  ],
+  "projects": [
+    {
+      "id": "traku-gimnazija",
+      "status": "igyvendinami",
+      "cat": "svietimas",
+      "work": "Rekonstrukcija",
+      "photo": "prj-mokykla",
+      "featured": true,
+      "title": "Trakų gimnazijos pastato rekonstravimas ir modernizavimas",
+      "full": "Mokslo paskirties Trakų gimnazijos pastato Birutės g. 44, Trakų m., rekonstravimo ir atnaujinimo (modernizavimo) darbai",
+      "client": "Trakų rajono savivaldybės administracija",
+      "place": "Birutės g. 44, Trakai"
+    },
+    {
+      "id": "sporto-centras-kauno-43",
+      "status": "igyvendinami",
+      "cat": "svietimas",
+      "work": "Rangos darbai",
+      "photo": "prj-sporto-sale",
+      "featured": true,
+      "title": "Sporto centras Kauno g. 43, Vilniuje",
+      "full": "Mokslo paskirties pastato dalies (sporto centro), Kauno g. 43, Vilniuje, rangos darbai",
+      "client": "Vilniaus miesto savivaldybės administracija",
+      "place": "Kauno g. 43, Vilnius"
+    },
+    {
+      "id": "kam-totoriu-25",
+      "status": "igyvendinti",
+      "cat": "valstybe",
+      "work": "Fasado tvarkyba",
+      "photo": "prj-istorinis-fasadas",
+      "featured": true,
+      "title": "Krašto apsaugos ministerijos pastato fasado tvarkyba",
+      "full": "Lietuvos Respublikos krašto apsaugos ministerijos pastato, esančio Vilniuje, Totorių g. 25, fasado tvarkybos ir remonto darbai",
+      "client": "Lietuvos Respublikos krašto apsaugos ministerija",
+      "place": "Totorių g. 25, Vilnius"
+    },
+    {
+      "id": "stoties-tunelis",
+      "status": "igyvendinti",
+      "cat": "infrastruktura",
+      "work": "Paprastasis remontas",
+      "photo": "prj-tunelis",
+      "featured": true,
+      "title": "Vilniaus geležinkelio stoties rūsys ir centrinis tunelis",
+      "full": "Vilniaus geležinkelio stoties rūsio patalpų ir centrinio tunelio, Geležinkelio g. 16, Vilniuje, pritaikymo keleivių pasienio ir muitinės kontrolės punkto įrengimui paprastojo remonto darbai",
+      "client": "AB „LTG Infra“",
+      "place": "Geležinkelio g. 16, Vilnius"
+    },
+    {
+      "id": "traku-ligonine",
+      "status": "igyvendinti",
+      "cat": "sveikata",
+      "work": "Modernizacija",
+      "photo": "prj-ligonine",
+      "featured": true,
+      "title": "Trakų ligoninės 3D3p korpuso modernizavimas",
+      "full": "Trakų ligoninės 3D3p korpuso modernizavimo ir akušerijos-ginekologijos skyriaus remonto darbai",
+      "client": "VšĮ Trakų ligoninė",
+      "place": "Trakai"
+    },
+    {
+      "id": "cerkve-trakai",
+      "status": "igyvendinti",
+      "cat": "kultura",
+      "work": "Rekonstrukcija",
+      "photo": "prj-cerkve",
+      "featured": true,
+      "title": "Šv. Dievo Motinos cerkvės stogo rekonstrukcija",
+      "full": "Šv. Dievo Motinos cerkvės rekonstravimo I etapo (stogo) darbai",
+      "client": "Trakų stačiatikių šv. Dievo Motinos gimimo parapija",
+      "place": "Maironio g. 2, Trakai"
+    },
+    {
+      "id": "poligonas-pabrade",
+      "status": "igyvendinti",
+      "cat": "valstybe",
+      "work": "Projektavimas ir statyba",
+      "photo": "prj-karinis",
+      "featured": true,
+      "title": "Gen. S. Žukausko poligono asmens higienos pastatai",
+      "full": "Lietuvos kariuomenės Generolo Adolfo Ramanausko kovinio rengimo centro Generolo Silvestro Žukausko poligono asmens higienos pastatų (42L1g ir 47L1g) paprastojo remonto projektavimo paslaugos ir statybos darbai",
+      "client": "Infrastruktūros plėtros departamentas prie Krašto apsaugos ministerijos",
+      "place": "Pabradė"
+    },
+    {
+      "id": "vagonu-cechas",
+      "status": "igyvendinti",
+      "cat": "infrastruktura",
+      "work": "Įrengimas",
+      "photo": "prj-cechas",
+      "featured": true,
+      "title": "Vagonų gamybos cecho įrengimas",
+      "full": "Vagonų gamybos cecho įrengimo darbai",
+      "client": "AB „LTG Cargo“",
+      "place": "Iešmininkų g. 17A, Vilnius"
+    },
+    {
+      "id": "silo-gimnazija",
+      "status": "igyvendinti",
+      "cat": "svietimas",
+      "work": "Kapitalinis remontas",
+      "photo": "prj-klase",
+      "title": "Baltosios Vokės „Šilo“ gimnazija",
+      "full": "Mokyklos paskirties pastato Vilniaus g. 8, Baltoji Vokė, Šalčininkų r. sav., kapitalinio remonto statybos darbai",
+      "client": "Šalčininkų rajono savivaldybės administracija",
+      "place": "Vilniaus g. 8, Baltoji Vokė"
+    },
+    {
+      "id": "baltupiu-progimnazija",
+      "status": "igyvendinti",
+      "cat": "svietimas",
+      "work": "Kapitalinis remontas",
+      "photo": "prj-gimnazija-sale",
+      "title": "Vilniaus Baltupių progimnazijos patalpos",
+      "full": "Vilniaus Baltupių progimnazijos dalies patalpų kapitalinio remonto darbai",
+      "client": "",
+      "place": "Vilnius"
+    },
+    {
+      "id": "peledziuko-darzelis",
+      "status": "igyvendinti",
+      "cat": "svietimas",
+      "work": "Rekonstrukcija",
+      "photo": "prj-darzelis",
+      "title": "Pagirių „Pelėdžiuko“ vaikų darželis",
+      "full": "Vilniaus rajono Pagirių „Pelėdžiuko“ vaikų darželio rekonstravimo darbai",
+      "client": "Vilniaus rajono savivaldybės administracija",
+      "place": "Šiltnamių g. 6, Pagiriai, Vilniaus r."
+    },
+    {
+      "id": "kaltanenu-centras",
+      "status": "igyvendinti",
+      "cat": "svietimas",
+      "work": "Rekonstrukcija",
+      "photo": "apie-objektas",
+      "title": "Mokykla, pertvarkyta į daugiafunkcinį centrą",
+      "full": "Pastato-mokyklos rekonstravimas, įrengiant daugiafunkcinį centrą",
+      "client": "Švenčionių rajono savivaldybės administracija",
+      "place": "Mokyklos g. 17, Kaltanėnai, Švenčionių r."
+    },
+    {
+      "id": "ugniagesiu-korpusas",
+      "status": "igyvendinti",
+      "cat": "svietimas",
+      "work": "Statyba",
+      "photo": "prj-ugniagesiai",
+      "title": "Ugniagesių gelbėtojų mokyklos gyvenamasis korpusas",
+      "full": "Ugniagesių gelbėtojų mokyklos gyvenamojo korpuso statybos darbai",
+      "client": "Priešgaisrinės apsaugos ir gelbėjimo departamento prie VRM Ugniagesių gelbėtojų mokykla",
+      "place": "Miško g. 9, Valčiūnai, Juodšilių sen."
+    },
+    {
+      "id": "sirvintu-ligonine",
+      "status": "igyvendinti",
+      "cat": "sveikata",
+      "work": "Kapitalinis remontas",
+      "photo": "prj-ligonine-2",
+      "title": "Širvintų ligoninės vidaus patalpos",
+      "full": "Širvintų ligoninės vidaus patalpų kapitalinio ir paprastojo remonto darbai",
+      "client": "VšĮ Širvintų ligoninė",
+      "place": "Vilniaus g. 85, Širvintos"
+    },
+    {
+      "id": "ukmerges-pspc",
+      "status": "igyvendinti",
+      "cat": "sveikata",
+      "work": "Kapitalinis remontas",
+      "photo": "prj-poliklinika",
+      "title": "Ukmergės pirminės sveikatos priežiūros centras",
+      "full": "Kapitalinio remonto darbai",
+      "client": "VšĮ „Ukmergės pirminės sveikatos priežiūros centras“",
+      "place": "Vytauto g. 105, Ukmergė"
+    },
+    {
+      "id": "daugiabutis-utena",
+      "status": "igyvendinti",
+      "cat": "gyvenamieji",
+      "work": "Modernizacija",
+      "photo": "prj-daugiabutis",
+      "title": "Daugiabučio modernizacija Utenoje",
+      "full": "Daugiabučio gyvenamojo namo modernizacijos darbai",
+      "client": "Utenos butų ūkis",
+      "place": "Aušros g. 26, Utena"
+    },
+    {
+      "id": "daugiabutis-stepono",
+      "status": "igyvendinti",
+      "cat": "gyvenamieji",
+      "work": "Modernizacija",
+      "photo": "prj-daugiabutis-pastoliai",
+      "title": "Daugiabučio modernizacija Šv. Stepono g.",
+      "full": "Daugiabučio gyvenamojo namo modernizavimo darbai",
+      "client": "Jungtinės veiklos įgaliotas asmuo",
+      "place": "Šv. Stepono g. 31B, Vilnius"
+    },
+    {
+      "id": "daugiabutis-naujininku",
+      "status": "igyvendinti",
+      "cat": "gyvenamieji",
+      "work": "Modernizacija",
+      "photo": "prj-daugiabutis-2",
+      "title": "Daugiabučio modernizacija Naujininkuose",
+      "full": "Daugiabučio gyvenamojo namo modernizavimo darbai",
+      "client": "UAB „Naujininkų ūkis“",
+      "place": "Naujininkų g. 1, Vilnius"
+    },
+    {
+      "id": "daugiabutis-ukmerge",
+      "status": "igyvendinti",
+      "cat": "gyvenamieji",
+      "work": "Modernizacija",
+      "photo": "prj-daugiabutis-3",
+      "title": "Daugiabučio modernizacija Ukmergėje",
+      "full": "Daugiabučio gyvenamojo namo modernizacijos darbai",
+      "client": "UAB „Ukmergės butų ūkis“",
+      "place": "Vilniaus g. 98A, Ukmergė"
+    },
+    {
+      "id": "daugiabutis-lazdynu",
+      "status": "igyvendinti",
+      "cat": "gyvenamieji",
+      "work": "Modernizacija",
+      "photo": "prj-daugiabutis-4",
+      "title": "Daugiabučio modernizacija Lazdynuose",
+      "full": "Daugiabučio gyvenamojo namo modernizavimo darbai",
+      "client": "UAB „Lazdynų butų ūkis“",
+      "place": "Lazdynų g. 20, Vilnius"
+    },
+    {
+      "id": "palepe-vytauto-5",
+      "status": "igyvendinti",
+      "cat": "gyvenamieji",
+      "work": "Įrengimas",
+      "photo": "prj-palepe",
+      "title": "Palėpės įrengimas Vytauto g. 5, Vilniuje",
+      "full": "Daugiabučio gyvenamojo namo Vytauto g. 5, Vilnius, palėpės įrengimo darbai",
+      "client": "",
+      "place": "Vytauto g. 5, Vilnius"
+    },
+    {
+      "id": "namas-rudamina",
+      "status": "igyvendinti",
+      "cat": "gyvenamieji",
+      "work": "Statyba",
+      "photo": "prj-namas",
+      "title": "Individualus gyvenamasis namas Rudaminoje",
+      "full": "Individualus namas Rudaminos sen., Rudaminos k., Čekėnų g. 11",
+      "client": "",
+      "place": "Čekėnų g. 11, Rudamina"
+    },
+    {
+      "id": "nakvynes-namai",
+      "status": "igyvendinti",
+      "cat": "gyvenamieji",
+      "work": "Rekonstrukcija",
+      "photo": "prj-nakvynes",
+      "title": "Nakvynės namų rekonstrukcija",
+      "full": "Nakvynės namų, esančių A. Kojelavičiaus g. 50, Vilnius, rekonstrukcijos darbai",
+      "client": "Vilniaus „Vilko pėdos“ namai",
+      "place": "A. Kojelavičiaus g. 50, Vilnius"
+    },
+    {
+      "id": "sapiegos-1",
+      "status": "igyvendinti",
+      "cat": "valstybe",
+      "work": "Įrengimas",
+      "photo": "prj-administracinis",
+      "title": "Administracinio pastato Sapiegos g. 1 pastogė",
+      "full": "Administracinio pastato Sapiegos g. 1, Vilniuje, pastogės patalpų įrengimas",
+      "client": "Turto valdymo ir ūkio departamentas prie Lietuvos Respublikos vidaus reikalų ministerijos",
+      "place": "Sapiegos g. 1, Vilnius"
+    },
+    {
+      "id": "senuju-traku-seniunija",
+      "status": "igyvendinti",
+      "cat": "valstybe",
+      "work": "Statyba",
+      "photo": "prj-seniunija",
+      "title": "Senųjų Trakų seniūnijos pastatas",
+      "full": "Senųjų Trakų seniūnijos pastato, Trakų g. 50, statybos darbai",
+      "client": "Trakų rajono savivaldybės administracija",
+      "place": "Trakų g. 50, Senieji Trakai"
+    },
+    {
+      "id": "stoties-laiptai",
+      "status": "igyvendinti",
+      "cat": "infrastruktura",
+      "work": "Remontas",
+      "photo": "prj-gelezinkelis",
+      "title": "Vilniaus geležinkelio stoties išoriniai laiptai",
+      "full": "Vilniaus geležinkelio stoties pastato išorinių laiptų remonto darbai",
+      "client": "AB „Lietuvos geležinkeliai“ filialas „Vilniaus geležinkelių infrastruktūra“",
+      "place": "Vilnius"
+    },
+    {
+      "id": "pelesos-tvora",
+      "status": "igyvendinti",
+      "cat": "infrastruktura",
+      "work": "Įrengimas",
+      "photo": "prj-tvora",
+      "title": "Laikinoji tvora Pelesos g. 10, Vilniuje",
+      "full": "Pelesos g. 10, Vilnius, laikinosios tvoros įrengimo darbai",
+      "client": "AB „Lietuvos geležinkeliai“",
+      "place": "Pelesos g. 10, Vilnius"
+    },
+    {
+      "id": "naujosios-vilnios-kc",
+      "status": "igyvendinti",
+      "cat": "kultura",
+      "work": "Modernizacija",
+      "photo": "prj-kultura",
+      "title": "Naujosios Vilnios kultūros centras",
+      "full": "Vilniaus Naujosios Vilnios kultūros centro pastato modernizavimo (vėdinimo sistemos ir gaisrinio vandentiekio) darbai",
+      "client": "Vilniaus Naujosios Vilnios kultūros centras",
+      "place": "Pergalės g. 8, Vilnius"
+    }
+  ],
+  "clients": [
+    "Krašto apsaugos ministerija",
+    "Turto valdymo ir ūkio departamentas prie VRM",
+    "AB „LTG Infra“",
+    "AB „LTG Cargo“",
+    "AB „Lietuvos geležinkeliai“",
+    "Vilniaus miesto savivaldybė",
+    "Vilniaus rajono savivaldybė",
+    "Trakų rajono savivaldybė",
+    "Šalčininkų rajono savivaldybė",
+    "Švenčionių rajono savivaldybė",
+    "VšĮ Trakų ligoninė",
+    "VšĮ Širvintų ligoninė",
+    "Ugniagesių gelbėtojų mokykla",
+    "Utenos butų ūkis",
+    "Infrastruktūros plėtros departamentas prie KAM",
+    "Lazdynų butų ūkis"
+  ],
+  "reasons": [
+    {
+      "icon": "target",
+      "title": "Orientacija į aiškų sprendimą",
+      "text": "Ieškome konstruktyviausio ir efektyviausio būdo pasiekti geriausią rezultatą. Konsultuodami atliekame situacijos analizę, įvertiname galimas rizikas ir patariame, kaip jas sumažinti."
+    },
+    {
+      "icon": "timer",
+      "title": "Operatyvumas",
+      "text": "Statybos darbus atliekame ir paslaugas suteikiame laiku arba anksčiau, bet niekada ne vėliau, nei buvo sutarta."
+    },
+    {
+      "icon": "hand-coins",
+      "title": "Aiški kainodara",
+      "text": "Taikome lanksčią kainų politiką ir paaiškiname, kaip apskaičiuojama paslaugų kaina. Su kiekvienu nauju klientu aptariame abiem pusėms priimtiniausią variantą."
+    },
+    {
+      "icon": "chat-text",
+      "title": "Informavimas",
+      "text": "Užsakovui visada suteikiame visą būtiną informaciją apie vykdomą objektą ir palaikome glaudų ryšį, todėl jis visada žino, kokiame etape yra darbai."
+    },
+    {
+      "icon": "users-three",
+      "title": "Dėmesys klientui",
+      "text": "Užsakovo poreikiai mums svarbiausi. Įsigiliname į iškeltus uždavinius ir reikalavimus, kad pateisintume lūkesčius ir prisidėtume prie užsakovo sėkmės."
+    }
+  ],
+  "values": [
+    {
+      "key": "Vizija",
+      "text": "Būti patikimu ir ilgalaikiu partneriu savo klientams, kad jie visada kreiptųsi į mus."
+    },
+    {
+      "key": "Misija",
+      "text": "Teikti aukščiausios kokybės profesionalias statybų sektoriaus paslaugas, laikytis aukštų kokybės standartų ir būti patikimu partneriu užsakovams."
+    },
+    {
+      "key": "Atsakomybė",
+      "text": "Jums visada bus suteiktos aukščiausios kokybės paslaugos. Dirbame profesionaliai, greitai ir operatyviai."
+    },
+    {
+      "key": "Patirtis",
+      "text": "UAB „VT statyba“ statybų sektoriuje aktyviai dirba nuo 2007 metų."
+    },
+    {
+      "key": "Kompetencija ir inovatyvumas",
+      "text": "Vadovaudamiesi aukštais kokybės standartais, teikiame visą statybų paslaugų komplektą. Aktyviai ieškome naujų ir kūrybiškų sprendimų, atsižvelgdami į individualius kliento poreikius."
+    }
+  ],
+  "certs": [
+    {
+      "code": "ISO 9001:2015",
+      "name": "Kokybės vadybos sistema",
+      "by": "Sertika",
+      "icon": "seal-check"
+    },
+    {
+      "code": "ISO 14001:2015",
+      "name": "Aplinkos apsaugos vadybos sistema",
+      "by": "Sertika",
+      "icon": "leaf"
+    },
+    {
+      "code": "ISO 45001:2018",
+      "name": "Darbuotojų saugos ir sveikatos vadybos sistema",
+      "by": "Sertika",
+      "icon": "hard-hat"
+    },
+    {
+      "code": "Atestatas",
+      "name": "Statinio statybos rangovo atestatas",
+      "by": "",
+      "icon": "certificate"
+    },
+    {
+      "code": "Atestatas",
+      "name": "Teisė eksploatuoti elektros įrenginius",
+      "by": "",
+      "icon": "lightning"
+    }
+  ],
+  "news": [
+    {
+      "id": "sniadeckio-gimnazija",
+      "date": "2018-09-24",
+      "date_lt": "2018 m. rugsėjo 24 d.",
+      "photo": "naujiena-sutartis",
+      "title": "UAB „VT statyba“ atliks Jano Sniadeckio gimnazijos remonto darbus",
+      "lead": "Pasirašyta Šalčininkų J. Sniadeckio gimnazijos edukacinių erdvių modernizavimo darbų sutartis. Bendras projekto biudžetas – 1 355 109,32 Eur.",
+      "body": [
+        "Šalčininkų rajono savivaldybės administracijos direktorius Josif Rybak ir UAB „VT statyba“ direktorius Tadeušas Bojarovičius pasirašė Šalčininkų J. Sniadeckio gimnazijos edukacinių erdvių modernizavimo projekto darbų vykdymo sutartį.",
+        "Projektas numato kelių pastato erdvių atnaujinimą. Pirmiausia statybininkai įsikurs bibliotekos ir skaityklos patalpose, palaipsniui pereidami prie aktų salės. Aktų salėje atsiras šiuolaikiška, komfortiška erdvė su oro kondicionavimo, garso ir vaizdo įranga.",
+        "Taip pat bus atnaujinti biologijos, chemijos ir technologijų kabinetai, valgykla, sporto salė ir persirengimo kambariai. Remonto darbai užtruks apie metus.",
+        "Bendras projekto biudžetas – 1 355 109,32 Eur, iš jų ES lėšos – 1 151 842,92 Eur, valstybės biudžeto lėšos – 101 633,19 Eur ir savivaldybės biudžeto lėšos – 101 633,21 Eur."
+      ],
+      "source": "salcininkai.lt"
+    },
+    {
+      "id": "jubiliejus-10",
+      "date": "2017-08-23",
+      "date_lt": "2017 m. rugpjūčio 23 d.",
+      "photo": "apie-planai",
+      "title": "UAB „VT statyba“ švenčia 10 metų jubiliejų",
+      "lead": "2007 m. rugpjūčio 23 d. įregistruota bendrovė mini pirmąjį veiklos dešimtmetį.",
+      "body": []
+    },
+    {
+      "id": "silo-gimnazija-sutartis",
+      "date": "2017-07-24",
+      "date_lt": "2017 m. liepos 24 d.",
+      "photo": "prj-klase",
+      "title": "Pasirašyta Baltosios Vokės „Šilo“ gimnazijos kapitalinio remonto sutartis",
+      "lead": "Numatytas vidaus patalpų pertvarkymas, perdangos sustiprinimas, pritaikymas žmonėms su negalia. Darbų vertė – 541 165,24 Eur.",
+      "body": [
+        "Šalčininkų rajono savivaldybės administracijos direktoriaus pavaduotoja Beata Petkevič ir UAB „VT statyba“ direktorius Tadeušas Bojarovičius pasirašė sutartį dėl Baltosios Vokės „Šilo“ gimnazijos kapitalinio remonto darbų.",
+        "Siekiant padidinti klasių skaičių, numatytas vidaus patalpų pertvarkymas. Bus keičiama grindų danga su laikančiąja konstrukcija, remontuojamos sienos ir lubos išsaugant esamus stiliaus elementus, keičiamos durys, įrengtas sanitarinis mazgas neįgaliesiems, sustiprinta perdanga ir įrengti nauji laiptų turėklai.",
+        "Lauke bus įrengtas pandusas, viduje – keltuvas iš pirmojo į antrąjį aukštą. Numatyta visiškai sutvarkyti šilumos punktą su šildymo sistema, pakeisti elektros instaliaciją, kompiuterinius ir ryšio tinklus.",
+        "Darbų vertė – 541 165,24 Eur."
+      ],
+      "source": "salcininkai.lt"
+    },
+    {
+      "id": "traku-ligonine-skyriai",
+      "date": "2016-04-28",
+      "date_lt": "2016 m. balandžio 28 d.",
+      "photo": "prj-ligonine",
+      "title": "Pacientų laukia atnaujinti du Trakų ligoninės skyriai",
+      "lead": "Po rekonstrukcijos veiklą atnaujino Akušerijos-ginekologijos ir Vaikų ligų skyriai.",
+      "body": [
+        "Po sėkmingai ir operatyviai UAB „VT statyba“ atliktų rekonstrukcijos darbų VšĮ Trakų ligoninėje balandžio 25 d. duris atvėrė Akušerijos-ginekologijos, o balandžio 18 d. – Vaikų ligų skyrius.",
+        "Darbai vykdomi pagal Lietuvos ir Šveicarijos bendradarbiavimo programą „Energiją tausojančių technologijų įdiegimas VšĮ Trakų ligoninėje, teikiančioje sveikatos priežiūros paslaugas nėščiosioms, gimdyvėms ir naujagimiams“."
+      ]
+    },
+    {
+      "id": "individualus-namas",
+      "date": "2016-04-18",
+      "date_lt": "2016 m. balandžio 18 d.",
+      "photo": "sertifikatai",
+      "title": "Nepraleiskite galimybės atnaujinti individualų namą",
+      "lead": "Padedame fiziniams asmenims atnaujinti namą: nuo paraiškos iki rangos darbų.",
+      "body": [
+        "Lietuvos aplinkos apsaugos investicijų fondas skelbė kvietimus fiziniams asmenims atnaujinti (modernizuoti) vieno ar dviejų butų gyvenamuosius namus ir naudoti atsinaujinančius energijos išteklius.",
+        "UAB „VT statyba“ gali padėti sklandžiai atnaujinti namą: siūlome visą projekto administravimo paslaugą – nuo paraiškos formos užpildymo iki rangos darbų."
+      ]
+    }
+  ],
+  "people": [
+    {
+      "role": "Direktorius",
+      "name": "Vasilijus Malko",
+      "phone": "+370 673 65489",
+      "href": "+37067365489",
+      "email": "v.malko@vtstatyba.lt"
+    },
+    {
+      "role": "Statybų direktorius (slėptuvės ir priedangos)",
+      "name": "Martynas Urbelionis",
+      "phone": "+370 660 07070",
+      "href": "+37066007070",
+      "email": ""
+    },
+    {
+      "role": "Buhalterija",
+      "name": "",
+      "phone": "+370 616 06575",
+      "href": "+37061606575",
+      "email": "info@vtstatyba.lt"
+    }
+  ],
+  "marquee": [
+    "Projektavimas",
+    "Generalinė ranga",
+    "Rekonstrukcija",
+    "Modernizacija",
+    "Kapitalinis remontas",
+    "Slėptuvės ir priedangos",
+    "Techninė priežiūra",
+    "Inžineriniai tinklai"
+  ],
+  "home_news": [
+    "sniadeckio-gimnazija",
+    "silo-gimnazija-sutartis",
+    "traku-ligonine-skyriai"
+  ]
+}

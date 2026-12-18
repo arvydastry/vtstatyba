@@ -1,0 +1,63 @@
+<!-- Mobilus meniu: XStore Mobile Panel / Off-Canvas -->
+<div class="mnav on-dark" id="mnav" data-mnav aria-hidden="true" data-lenis-prevent>
+  <div class="mnav__in">
+    <ul class="mnav__list">
+{{gen:mnav}}
+    </ul>
+    <div class="mnav__foot">
+      <a href="tel:{{phone_href}}">{{i:phone}}{{phone}}</a>
+      <a href="mailto:{{email}}">{{i:envelope-simple}}{{email}}</a>
+      <a class="btn btn--blue" href="kontaktai.html#forma" data-quote><span class="btn__t" data-t="Gauti pasiūlymą"><span>Gauti pasiūlymą</span></span><span class="btn__i">{{i:arrow-up-right}}</span></a>
+    </div>
+  </div>
+</div>
+
+<!-- Užklausos skydelis: XStore Off-Canvas (arba Modal Popup) + Contact Form 7 -->
+<div class="qd" data-qd aria-hidden="true">
+  <div class="qd__bg" data-qd-close></div>
+  <aside class="qd__panel" role="dialog" aria-modal="true" aria-labelledby="qd-title" data-lenis-prevent>
+    <div class="qd__head">
+      <div>
+        <span class="eyebrow">Užklausa</span>
+        <h2 class="h3" id="qd-title">Aprašykite objektą – pateiksime pasiūlymą</h2>
+      </div>
+      <button class="qd__x" type="button" data-qd-close aria-label="Uždaryti">{{i:x}}</button>
+    </div>
+    {{gen:form qd}}
+    <div class="qd__direct">
+      <a href="tel:{{phone_href}}">{{i:phone}}<span><small>Direktorius</small>{{phone}}</span></a>
+      <a href="mailto:{{email}}">{{i:envelope-simple}}<span><small>El. paštas</small>{{email}}</span></a>
+    </div>
+  </aside>
+</div>
+
+<!-- Paieška: XStore Search (Ajax) – demo -->
+<div class="srch" data-srch aria-hidden="true">
+  <div class="srch__bg" data-srch-close></div>
+  <div class="srch__box" role="dialog" aria-modal="true" aria-label="Paieška">
+    <form class="srch__form" data-srch-form>
+      {{i:magnifying-glass}}
+      <input type="search" placeholder="Ieškoti paslaugų ar projektų…" aria-label="Paieškos frazė" data-srch-in>
+      <button type="button" class="srch__x" data-srch-close aria-label="Uždaryti">{{i:x}}</button>
+    </form>
+    <div class="srch__panel" data-lenis-prevent>
+    <ul class="srch__res" data-srch-res></ul>
+    <p class="srch__hint">Pvz.: <button type="button" data-srch-q="slėptuvės">slėptuvės</button> <button type="button" data-srch-q="mokykla">mokykla</button> <button type="button" data-srch-q="ligoninė">ligoninė</button> <button type="button" data-srch-q="elektros">elektros</button></p>
+    </div>
+  </div>
+</div>
+
+<!-- Modalas: projektai ir naujienos -->
+<div class="mdl" data-mdl aria-hidden="true">
+  <div class="mdl__bg" data-mdl-close></div>
+  <div class="mdl__box" role="dialog" aria-modal="true" aria-labelledby="mdl-title" data-lenis-prevent>
+    <button class="mdl__x" type="button" data-mdl-close aria-label="Uždaryti">{{i:x}}</button>
+    <div class="mdl__body" data-mdl-body></div>
+  </div>
+</div>
+
+{{gen:search_json}}
+{{gen:projects_json}}
+<div class="toast" data-toast role="status" aria-live="polite">{{i:info}}<span></span></div>
+<a class="totop" href="#main" data-totop aria-label="Į viršų"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" pathLength="1"/></svg>{{i:arrow-up}}</a>
+<div class="cur" data-cur aria-hidden="true"><span></span></div>

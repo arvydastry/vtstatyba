@@ -1,0 +1,24 @@
+<!-- Elementor: sekcija su fono video + Contact Form 7. Juostos priartėjimas slenkant – child temos GSAP -->
+<section class="cta" id="uzklausa">
+  <div class="wrap">
+    <div class="cta__band on-dark" data-band>
+      <div class="cta__bg">{{vid:cta-vakaras cta__vid}}</div>
+      <div class="cta__shade"></div>
+      <div class="cta__in">
+        <div class="cta__txt">
+          <span class="eyebrow" data-rv>Užklausa</span>
+          <h2 class="h2" data-split>Pasiruoškime <em>jūsų objektui</em></h2>
+          <p class="lead" data-rv>Aprašykite darbus ir terminus – operatyviai įvertinsime poreikius ir pateiksime komercinį pasiūlymą.</p>
+          <ul class="cta__contacts" data-rv>
+            <li><a href="tel:{{phone_href}}">{{i:phone}}<span><small>Direktorius Vasilijus Malko</small>{{phone}}</span></a></li>
+            <li><a href="tel:{{phone_office_href}}">{{i:buildings}}<span><small>Biuras</small>{{phone_office}}</span></a></li>
+            <li><a href="mailto:{{email}}">{{i:envelope-simple}}<span><small>El. paštas</small>{{email}}</span></a></li>
+          </ul>
+        </div>
+        <div class="cta__card" data-rv>
+          {{gen:form cta}}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

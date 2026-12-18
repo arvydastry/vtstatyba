@@ -1,0 +1,48 @@
+<!-- XStore: Header Builder (Top bar + Main header), Transparent header pradžios puslapyje + Sticky header (Smart: slepiasi slenkant žemyn) -->
+<header class="hdr" data-hdr>
+  <div class="tb">
+    <div class="wrap tb__in">
+      <div class="tb__l">
+        <a href="tel:{{phone_href}}" class="tb__a">{{i:phone}}<span>{{phone}}</span></a>
+        <a href="mailto:{{email}}" class="tb__a">{{i:envelope-simple}}<span>{{email}}</span></a>
+        <span class="tb__a tb__a--hide">{{i:map-pin}}<span>{{address}}</span></span>
+      </div>
+      <div class="tb__r">
+        <span class="tb__note">{{i:seal-check}}ISO 9001 · ISO 14001 · ISO 45001</span>
+        <div class="lang" data-lang>
+          <button class="lang__btn" type="button" aria-expanded="false" aria-haspopup="true">LT {{i:caret-down}}</button>
+          <div class="lang__menu"><a href="#" aria-current="true">Lietuvių</a><a href="#" data-demo="lang">English</a><a href="#" data-demo="lang">Polski</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hdr__bar">
+    <div class="wrap hdr__in">
+      <a class="logo" href="index.html" aria-label="VT Statyba – pradžia">{{logo}}</a>
+      <nav class="nav" aria-label="Pagrindinis meniu">
+        <ul class="nav__list">
+{{gen:nav}}
+        </ul>
+      </nav>
+      <div class="hdr__act">
+        <button class="hdr__ic" type="button" data-search aria-label="Paieška">{{i:magnifying-glass}}</button>
+        <a class="btn btn--blue btn--sm hdr__cta" href="kontaktai.html#forma" data-quote data-magnet><span class="btn__t" data-t="Gauti pasiūlymą"><span>Gauti pasiūlymą</span></span><span class="btn__i">{{i:arrow-up-right}}</span></a>
+        <button class="burger" type="button" data-menu aria-expanded="false" aria-controls="mnav" aria-label="Atidaryti meniu"><i></i><i></i><i></i></button>
+      </div>
+    </div>
+  </div>
+  <!-- XStore: Mega Menu (Static Block) – paslaugų sąrašas su miniatiūromis ir reklaminiu bloku -->
+  <div class="mega" data-mega-panel id="mega-paslaugos">
+    <div class="wrap mega__in">
+      <div class="mega__grid">
+{{gen:mega}}
+      </div>
+      <a class="mega__promo" href="slepetuves.html" data-cursor="Plačiau">
+        <img src="assets/img/photos/bunkeris-durys-sm.webp" alt="" loading="lazy" decoding="async">
+        <span class="mega__promo-tag">Nauja paslauga</span>
+        <span class="mega__promo-t">Bunkeriai, priedangos ir slėptuvės</span>
+        <span class="mega__promo-l">Projektuojame, statome, įrengiame {{i:arrow-right}}</span>
+      </a>
+    </div>
+  </div>
+</header>

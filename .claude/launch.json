@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "vtstatyba", "runtimeExecutable": "python3", "runtimeArgs": ["serve.py", "8191"], "port": 8191 }
+  ]
+}

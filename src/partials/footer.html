@@ -1,0 +1,50 @@
+<!-- XStore: Footer Builder / Static Block. Atsidengimas iš po turinio: position: sticky child temos CSS -->
+<footer class="ftr on-dark" data-ftr>
+  <div class="ftr__grid-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="ftr__top">
+      <h2 class="h2 ftr__h" data-split>Turite objektą?<br><em>Aptarkime&nbsp;jį.</em></h2>
+      <div class="ftr__cta" data-rv>
+        <a class="btn btn--blue" href="kontaktai.html#forma" data-quote data-magnet><span class="btn__t" data-t="Gauti pasiūlymą"><span>Gauti pasiūlymą</span></span><span class="btn__i">{{i:arrow-up-right}}</span></a>
+        <a class="ftr__tel" href="tel:{{phone_href}}"><span>Skambinkite</span>{{phone}}</a>
+      </div>
+    </div>
+    <div class="ftr__cols">
+      <div class="ftr__col ftr__col--about" data-rv>
+        <a class="logo logo--light" href="index.html" aria-label="VT Statyba – pradžia">{{logo}}</a>
+        <p>Statome, remontuojame ir rekonstruojame įvairios paskirties pastatus visoje Lietuvoje nuo 2007 metų.</p>
+        <ul class="ftr__badges"><li>ISO 9001</li><li>ISO 14001</li><li>ISO 45001</li></ul>
+      </div>
+      <div class="ftr__col" data-rv style="--d:.06s">
+        <h3 class="ftr__t">Paslaugos</h3>
+        <ul class="ftr__links">
+{{gen:service_links}}
+        </ul>
+      </div>
+      <div class="ftr__col" data-rv style="--d:.12s">
+        <h3 class="ftr__t">Įmonė</h3>
+        <ul class="ftr__links">
+          <li><a href="apie-mus.html">Apie mus</a></li>
+          <li><a href="apie-mus.html#atestatai">Atestatai ir sertifikatai</a></li>
+          <li><a href="projektai.html">Projektai</a></li>
+          <li><a href="naujienos.html">Naujienos</a></li>
+          <li><a href="kontaktai.html">Kontaktai</a></li>
+        </ul>
+      </div>
+      <div class="ftr__col" data-rv style="--d:.18s">
+        <h3 class="ftr__t">Kontaktai</h3>
+        <ul class="ftr__info">
+          <li>{{i:map-pin}}<span>{{address}}<br>{{zip}}</span></li>
+          <li>{{i:phone}}<span><a href="tel:{{phone_office_href}}">{{phone_office}}</a><br><a href="tel:{{phone_href}}">{{phone}}</a></span></li>
+          <li>{{i:envelope-simple}}<span><a href="mailto:{{email}}">{{email}}</a></span></li>
+        </ul>
+        <p class="ftr__req">Įm. kodas {{code}}<br>PVM kodas {{vat}}</p>
+      </div>
+    </div>
+    <div class="ftr__word" aria-hidden="true"><span class="ftr__w" data-ftr-word>VT&nbsp;STATYBA</span></div>
+    <div class="ftr__bottom">
+      <span>© 2026 {{legal}}. Be raštiško sutikimo svetainės informaciją publikuoti draudžiama.</span>
+      <span class="ftr__links-inline"><a href="#" data-demo="privacy">Privatumo politika</a><a href="#" data-demo="privacy">Slapukai</a><span class="ftr__demo">Dizaino demo</span></span>
+    </div>
+  </div>
+</footer>

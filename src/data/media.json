@@ -1,0 +1,500 @@
+{
+ "videos": [
+  {
+   "out": "hero-statyba",
+   "id": 13680349,
+   "url": "https://videos.pexels.com/video-files/13680349/13680349-hd_1920_1080_30fps.mp4",
+   "author": "Mathias De Rivo",
+   "page": "https://www.pexels.com/video/drone-video-of-cranes-at-a-construction-site-in-a-rural-area-13680349/",
+   "ss": 106,
+   "t": 12,
+   "w": 1920,
+   "crf": 29,
+   "mobile": true,
+   "use": "Pradžia: hero 1 skaidrė; projektų puslapio antraštė",
+   "alt": "Bokštiniai kranai virš didelės statybų aikštelės iš paukščio skrydžio"
+  },
+  {
+   "out": "hero-fasadas",
+   "id": 19722972,
+   "url": "https://videos.pexels.com/video-files/19722972/19722972-hd_1920_1080_30fps.mp4",
+   "author": "binary Ego",
+   "page": "https://www.pexels.com/video/the-building-where-the-apartment-is-located-19722972/",
+   "ss": 3,
+   "t": 12,
+   "w": 1920,
+   "crf": 28,
+   "mobile": true,
+   "use": "Pradžia: hero 2 skaidrė",
+   "alt": "Modernizuotų daugiabučių fasadai, filmuoti iš kylančio drono"
+  },
+  {
+   "out": "hero-betonas",
+   "id": 39924253,
+   "url": "https://videos.pexels.com/video-files/39924253/17034471_1920_1080_30fps.mp4",
+   "author": "Sergei Starostin",
+   "page": "https://www.pexels.com/video/concrete-pouring-at-construction-site-39924253/",
+   "ss": 0,
+   "t": 8.1,
+   "w": 1920,
+   "crf": 30,
+   "mobile": true,
+   "use": "Pradžia: hero 3 skaidrė",
+   "alt": "Betonas pilamas į klojinius su armatūros karkasu"
+  },
+  {
+   "out": "apie-kranas",
+   "id": 9343478,
+   "url": "https://videos.pexels.com/video-files/9343478/9343478-hd_1920_1080_30fps.mp4",
+   "author": "岳威 梁",
+   "page": "https://www.pexels.com/video/video-of-metals-hanging-in-the-crane-9343478/",
+   "ss": 2,
+   "t": 12,
+   "w": 1920,
+   "crf": 28,
+   "mobile": false,
+   "use": "Pradžia: „Apie mus“ koliažas; „Apie mus“ antraštė",
+   "alt": "Bokštinis kranas kelia metalines sijas mėlyno dangaus fone"
+  },
+  {
+   "out": "cta-vakaras",
+   "id": 39583281,
+   "url": "https://videos.pexels.com/video-files/39583281/16871440_1920_1080_25fps.mp4",
+   "author": "Florian Delée",
+   "page": "https://www.pexels.com/video/4k-construction-cranes-at-sunset-39583281/",
+   "ss": 8,
+   "t": 12,
+   "w": 1600,
+   "crf": 28,
+   "mobile": false,
+   "use": "Užklausos juosta visuose puslapiuose",
+   "alt": "Statybų kranų siluetai vakaro danguje po saulėlydžio"
+  },
+  {
+   "out": "kasimas",
+   "id": 31264430,
+   "url": "https://videos.pexels.com/video-files/31264430/13351905_1920_1080_60fps.mp4",
+   "author": "Adem Albayrak",
+   "page": "https://www.pexels.com/video/aerial-shot-of-excavator-in-action-digging-soil-31264430/",
+   "ss": 2,
+   "t": 12,
+   "w": 1280,
+   "crf": 33,
+   "mobile": false,
+   "use": "Pradžia: „Kaip dirbame“ fonas",
+   "alt": "Ekskavatorius kasa gruntą statybų aikštelėje, vaizdas iš viršaus"
+  },
+  {
+   "out": "svc-projektavimas",
+   "id": 4457865,
+   "url": "https://videos.pexels.com/video-files/4457865/4457865-hd_1920_1080_24fps.mp4",
+   "author": "Engin Altundağ",
+   "page": "https://www.pexels.com/video/a-person-making-a-blueprint-4457865/",
+   "ss": 0,
+   "t": 9.1,
+   "w": 1280,
+   "crf": 28,
+   "mobile": false,
+   "use": "Paslauga: projektavimas",
+   "alt": "Architekto ranka su liniuote braižo pastato planą"
+  },
+  {
+   "out": "svc-bendrieji",
+   "id": 39933087,
+   "url": "https://videos.pexels.com/video-files/39933087/17040342_1920_1080_30fps.mp4",
+   "author": "Sergei Starostin",
+   "page": "https://www.pexels.com/video/close-up-of-construction-worker-tying-rebar-39933087/",
+   "ss": 0,
+   "t": 7.1,
+   "w": 1920,
+   "crf": 30,
+   "mobile": false,
+   "use": "Paslauga: bendrieji statybos darbai; paslaugų puslapio antraštė",
+   "alt": "Darbininkas replėmis riša armatūros strypus statybvietėje"
+  },
+  {
+   "out": "svc-specialieji",
+   "id": 7584762,
+   "url": "https://videos.pexels.com/video-files/7584762/7584762-hd_1920_1080_25fps.mp4",
+   "author": "Stepan SK",
+   "page": "https://www.pexels.com/video/a-person-doing-plumbing-7584762/",
+   "ss": 0,
+   "t": 10,
+   "w": 1280,
+   "crf": 28,
+   "mobile": false,
+   "use": "Paslauga: specialieji statybos darbai",
+   "alt": "Meistro ranka montuoja vandentiekio vamzdžių jungtis prie sienos"
+  },
+  {
+   "out": "svc-genranga",
+   "id": 6474143,
+   "url": "https://videos.pexels.com/video-files/6474143/6474143-hd_1920_1080_25fps.mp4",
+   "author": "Tima Miroshnichenko",
+   "page": "https://www.pexels.com/video/people-looking-the-plan-6474143/",
+   "ss": 2,
+   "t": 12,
+   "w": 1280,
+   "crf": 28,
+   "mobile": false,
+   "use": "Paslauga: generalinė ranga",
+   "alt": "Du specialistai aptaria pastato planą renovuojamoje patalpoje"
+  },
+  {
+   "out": "svc-prieziura",
+   "id": 6474281,
+   "url": "https://videos.pexels.com/video-files/6474281/6474281-hd_1920_1080_25fps.mp4",
+   "author": "Tima Miroshnichenko",
+   "page": "https://www.pexels.com/video/close-up-footage-of-a-person-using-level-ruler-6474281/",
+   "ss": 0,
+   "t": 7.1,
+   "w": 1280,
+   "crf": 28,
+   "mobile": false,
+   "use": "Paslauga: techninė priežiūra",
+   "alt": "Ranka pirštinėje tikrina betoninės sienos lygumą gulsčiuku"
+  },
+  {
+   "out": "svc-sauga",
+   "id": 6474360,
+   "url": "https://videos.pexels.com/video-files/6474360/6474360-hd_1920_1080_25fps.mp4",
+   "author": "Tima Miroshnichenko",
+   "page": "https://www.pexels.com/video/a-man-wearing-a-hard-hat-6474360/",
+   "ss": 1,
+   "t": 10,
+   "w": 1280,
+   "crf": 28,
+   "mobile": false,
+   "use": "Paslauga: darbų saugos koordinavimas",
+   "alt": "Statybininkas užsideda baltą apsauginį šalmą prie betoninės sienos"
+  },
+  {
+   "out": "svc-inzinerines",
+   "id": 10151854,
+   "url": "https://videos.pexels.com/video-files/10151854/10151854-hd_1920_1080_24fps.mp4",
+   "author": "Videas Cl",
+   "page": "https://www.pexels.com/video/electricians-working-at-substation-10151854/",
+   "ss": 2,
+   "t": 11.1,
+   "w": 1280,
+   "crf": 31,
+   "mobile": false,
+   "use": "Paslauga: inžinerinės paslaugos (elektra)",
+   "alt": "Elektrikai su šalmais dirba aukštos įtampos pastotėje"
+  },
+  {
+   "out": "svc-energinis",
+   "id": 29296279,
+   "url": "https://videos.pexels.com/video-files/29296279/12633833_1920_1080_24fps.mp4",
+   "author": "UrbanGrid",
+   "page": "https://www.pexels.com/video/thermal-imaging-home-inspection-demonstration-29296279/",
+   "ss": 0,
+   "t": 7.1,
+   "w": 1280,
+   "crf": 28,
+   "mobile": false,
+   "use": "Paslauga: energinio naudingumo sertifikavimas",
+   "alt": "Specialistas termovizoriumi tikrina patalpos sienų šilumos nuostolius"
+  },
+  {
+   "out": "svc-slepetuves",
+   "id": 5988812,
+   "url": "https://videos.pexels.com/video-files/5988812/5988812-hd_1920_1080_30fps.mp4",
+   "author": "Matthias Groeneveld",
+   "page": "https://www.pexels.com/video/an-ancient-bunker-5988812/",
+   "ss": 24,
+   "t": 11.1,
+   "w": 1920,
+   "crf": 28,
+   "mobile": false,
+   "use": "Paslauga: slėptuvės; pradžios slėptuvių blokas; slėptuvių puslapio antraštė",
+   "alt": "Betoninio bunkerio įėjimas su sunkiomis plieninėmis durimis"
+  },
+  {
+   "out": "bunkeris-video",
+   "id": 16035622,
+   "url": "https://videos.pexels.com/video-files/16035622/16035622-hd_1920_1080_30fps.mp4",
+   "author": "Sururi Ballıdağ Director",
+   "page": "https://www.pexels.com/video/a-crane-is-lifting-a-large-metal-box-into-a-tunnel-16035622/",
+   "ss": 2,
+   "t": 10,
+   "w": 1280,
+   "crf": 32,
+   "mobile": false,
+   "use": "Slėptuvių puslapis: techninių privalumų fonas",
+   "alt": "Kranas nuleidžia masyvų konstrukcijos elementą į gilią šachtą"
+  }
+ ],
+ "photos": [
+  {
+   "file": "apie-inzinieriai",
+   "id": 3680959,
+   "author": "Aleksey",
+   "alt": "Du statybų inžinieriai šalmuose aptaria darbus betoniniame karkase",
+   "use": "Pradžia ir „Apie mus“: koliažas, generalinė ranga"
+  },
+  {
+   "file": "apie-planai",
+   "id": 5583255,
+   "author": "Thirdman",
+   "alt": "Baltas apsauginis šalmas ant brėžinių su pieštukais ir liniuote",
+   "use": "Pradžia: koliažas; mega meniu"
+  },
+  {
+   "file": "apie-objektas",
+   "id": 18145430,
+   "author": "Bogdan Krupin",
+   "alt": "Modernus visuomeninis pastatas su stiklinėmis galerijomis",
+   "use": "„Apie mus“; projektas Kaltanėnuose"
+  },
+  {
+   "file": "naujiena-sutartis",
+   "id": 8441790,
+   "author": "Kampus Production",
+   "alt": "Verslo partnerių rankų paspaudimas prie stalo su sutartimi",
+   "use": "Naujienos: J. Sniadeckio gimnazija; naujienų antraštė"
+  },
+  {
+   "file": "bunkeris-durys",
+   "id": 29807086,
+   "author": "Raul Ling",
+   "alt": "Masyvių plieninių seifo durų užrakto ratas iš arti",
+   "use": "Mega meniu, slėptuvės"
+  },
+  {
+   "file": "bunkeris-vidus",
+   "id": 16723161,
+   "author": "Masi",
+   "alt": "Siauras betoninis slėptuvės koridorius su lempomis lubose",
+   "use": "Slėptuvės (atsarginė)"
+  },
+  {
+   "file": "bunkeris-moduliai",
+   "id": 37432684,
+   "author": "Sóc Năng Động",
+   "alt": "Surenkami betono blokai su kėlimo kilpomis statybvietėje",
+   "use": "Slėptuvės: komerciniam sektoriui"
+  },
+  {
+   "file": "bunkeris-vedinimas",
+   "id": 32032996,
+   "author": "Bingqian Li",
+   "alt": "Cinkuoti spiraliniai ventiliacijos ortakiai techninėje patalpoje",
+   "use": "Paslaugos: inžinerinės sistemos"
+  },
+  {
+   "file": "betonas-armatura",
+   "id": 39193533,
+   "author": "NEOSiAM 18+",
+   "alt": "Armatūros tinklų rietuvė prieš betonavimo darbus",
+   "use": "Pradžia: „Kodėl VT Statyba?“"
+  },
+  {
+   "file": "sertifikatai",
+   "id": 544965,
+   "author": "Burst",
+   "alt": "Statybų inspektorius pildo patikros žiniaraštį ant brėžinių",
+   "use": "Paslauga: techninė priežiūra"
+  },
+  {
+   "file": "vilnius",
+   "id": 28975991,
+   "author": "Zenith",
+   "alt": "Vilniaus senamiesčio stogai ir Šv. Jonų bažnyčios varpinė",
+   "use": "Kontaktai"
+  },
+  {
+   "file": "prj-mokykla",
+   "id": 36078146,
+   "author": "Alari Tammsalu",
+   "alt": "Modernus mokyklos pastatas tarp pušų, vaizdas iš viršaus",
+   "use": "Projektas: Trakų gimnazija"
+  },
+  {
+   "file": "prj-klase",
+   "id": 6992138,
+   "author": "Alex Koch",
+   "alt": "Šviesi atnaujinta klasė su ant stalų užverstomis kėdėmis",
+   "use": "Projektas ir naujiena: „Šilo“ gimnazija"
+  },
+  {
+   "file": "prj-gimnazija-sale",
+   "id": 5506053,
+   "author": "Mike van Schoonderwalt",
+   "alt": "Šviesi aktų salė su pakopomis išdėstytomis kėdžių eilėmis",
+   "use": "Projektas: Baltupių progimnazija"
+  },
+  {
+   "file": "prj-sporto-sale",
+   "id": 4946389,
+   "author": "Maria Orlova",
+   "alt": "Sporto salė su blizgančiomis medinėmis grindimis ir krepšinio lenta",
+   "use": "Projektas: sporto centras Kauno g. 43"
+  },
+  {
+   "file": "prj-ligonine",
+   "id": 11660581,
+   "author": "adrian vieriu",
+   "alt": "Šviesus ligoninės koridorius su tvarkingai sustatytomis lovomis",
+   "use": "Projektas ir naujiena: Trakų ligoninė"
+  },
+  {
+   "file": "prj-ligonine-2",
+   "id": 5203594,
+   "author": "Enrique Silva",
+   "alt": "Šviesus ligoninės koridorius su palatų durimis",
+   "use": "Projektas: Širvintų ligoninė",
+   "alt_of": "prj-ligonine"
+  },
+  {
+   "file": "prj-poliklinika",
+   "id": 8459996,
+   "author": "Los Muertos Crew",
+   "alt": "Šviesi poliklinikos registratūra ir laukiamasis su mėlynomis kėdėmis",
+   "use": "Projektas: Ukmergės PSPC"
+  },
+  {
+   "file": "prj-darzelis",
+   "id": 8535629,
+   "author": "Ksenia Chernaya",
+   "alt": "Šviesi darželio grupės patalpa su mažomis medinėmis kėdutėmis",
+   "use": "Projektas: „Pelėdžiuko“ darželis; slėptuvės"
+  },
+  {
+   "file": "prj-daugiabutis",
+   "id": 37233345,
+   "author": "SHOX ART",
+   "alt": "Renovuoti spalvingi daugiabučiai tarp žalių medžių, vaizdas iš viršaus",
+   "use": "Projektas: daugiabutis Utenoje; energinis naudingumas"
+  },
+  {
+   "file": "prj-daugiabutis-pastoliai",
+   "id": 41178666,
+   "author": "Paul Oor",
+   "alt": "Daugiabučio fasado šiltinimo darbai, pastatas apjuostas pastoliais",
+   "use": "Projektas: daugiabutis Šv. Stepono g."
+  },
+  {
+   "file": "prj-daugiabutis-2",
+   "id": 29174543,
+   "author": "SHOX ART",
+   "alt": "Renovuotas žalios ir geltonos spalvos daugiabutis su gėlynais",
+   "use": "Projektas: daugiabutis Naujininkuose",
+   "alt_of": "prj-daugiabutis"
+  },
+  {
+   "file": "prj-daugiabutis-3",
+   "id": 5511097,
+   "author": "Mike van Schoonderwalt",
+   "alt": "Fasado šiltinimo darbai: pastoliai ir šiltinimo plokštės",
+   "use": "Projektas: daugiabutis Ukmergėje",
+   "alt_of": "prj-daugiabutis-pastoliai"
+  },
+  {
+   "file": "prj-daugiabutis-4",
+   "id": 14851016,
+   "author": "Marcus Lenk",
+   "alt": "Renovuotų daugiabučių geltoni ir balti fasadai",
+   "use": "Projektas: daugiabutis Lazdynuose",
+   "alt_of": "prj-daugiabutis"
+  },
+  {
+   "file": "prj-palepe",
+   "id": 8146154,
+   "author": "Max Vakhtbovych",
+   "alt": "Įrengta palėpė su stoglangiais ir medinėmis grindimis",
+   "use": "Projektas: palėpė Vytauto g. 5"
+  },
+  {
+   "file": "prj-namas",
+   "id": 7587878,
+   "author": "Max Vakhtbovych",
+   "alt": "Modernus grafito spalvos individualus namas su veja tarp pušų",
+   "use": "Projektas: namas Rudaminoje; slėptuvės; naujiena"
+  },
+  {
+   "file": "prj-nakvynes",
+   "id": 37192986,
+   "author": "Marlon Castor",
+   "alt": "Kuklus atnaujintas dviejų aukštų mūrinis pastatas saulėtą dieną",
+   "use": "Projektas: nakvynės namai"
+  },
+  {
+   "file": "prj-cerkve",
+   "id": 37652987,
+   "author": "Andrew Swarga",
+   "alt": "Stačiatikių cerkvės skardinis stogas su kupolais",
+   "use": "Projektas: cerkvės stogas Trakuose"
+  },
+  {
+   "file": "prj-gelezinkelis",
+   "id": 29031305,
+   "author": "Wolfgang Weiser",
+   "alt": "Istorinis geležinkelio stoties pastatas prie bėgių saulėtą dieną",
+   "use": "Projektas: stoties laiptai"
+  },
+  {
+   "file": "prj-tunelis",
+   "id": 37821597,
+   "author": "cami",
+   "alt": "Modernus požeminis pėsčiųjų tunelis su šviesos juostomis",
+   "use": "Projektas: stoties tunelis"
+  },
+  {
+   "file": "prj-cechas",
+   "id": 29224552,
+   "author": "Cemrecan Yurtman",
+   "alt": "Erdvus pramoninis cechas su tiltiniu kranu ir dienos šviesa",
+   "use": "Projektas: vagonų cechas"
+  },
+  {
+   "file": "prj-tvora",
+   "id": 29567523,
+   "author": "Jan van der Wolf",
+   "alt": "Mėlyna laikina statybvietės tvora su atitvarais ir stulpeliais",
+   "use": "Projektas: laikinoji tvora"
+  },
+  {
+   "file": "prj-kultura",
+   "id": 27781607,
+   "author": "Masood Aslami",
+   "alt": "Moderni koncertų salė su medinėmis lubų arkomis ir scena",
+   "use": "Projektas: Naujosios Vilnios kultūros centras"
+  },
+  {
+   "file": "prj-istorinis-fasadas",
+   "id": 23284184,
+   "author": "Maryia Siutsova",
+   "alt": "Klasikinio fasado restauravimas su skulptūromis ir pastoliais",
+   "use": "Projektas: KAM pastato fasadas"
+  },
+  {
+   "file": "prj-administracinis",
+   "id": 33145553,
+   "author": "Lonneke Deutekom",
+   "alt": "Renovuotas biuras palėpėje su medinėmis stogo sijomis",
+   "use": "Projektas: Sapiegos g. 1 pastogė"
+  },
+  {
+   "file": "prj-karinis",
+   "id": 7598375,
+   "author": "Max Vakhtbovych",
+   "alt": "Modernus tarnybinis pastatas pušyne, apšviestas saulės",
+   "use": "Projektas: poligonas Pabradėje"
+  },
+  {
+   "file": "prj-ugniagesiai",
+   "id": 31656167,
+   "author": "SHOX ART",
+   "alt": "Modernus daugiaaukštis bendrabučio pastatas su balkonais",
+   "use": "Projektas: Ugniagesių gelbėtojų mokykla"
+  },
+  {
+   "file": "prj-seniunija",
+   "id": 7587829,
+   "author": "Max Vakhtbovych",
+   "alt": "Nedidelis modernus medinis visuomeninis pastatas žiemą",
+   "use": "Projektas: Senųjų Trakų seniūnija"
+  }
+ ]
+}

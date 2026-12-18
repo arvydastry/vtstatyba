@@ -1,0 +1,25 @@
+<!--meta {"title": "Paslaugos – VT Statyba", "description": "Projektavimas, bendrieji ir specialieji statybos darbai, generalinė ranga, techninė priežiūra, darbų saugos koordinavimas, elektros tinklai iki 10 kV, energinio naudingumo sertifikavimas, slėptuvės.", "page": "paslaugos", "bodyclass": "has-hero", "scripts": "<script src=\"assets/js/pages.js\"></script>"}-->
+
+<!-- Elementor: puslapio antraštė su fono video ir „Breadcrumbs“ (XStore Breadcrumbs) -->
+<section class="phero on-dark">
+  <div class="phero__media" data-phero>{{vid:svc-bendrieji}}</div>
+  <div class="wrap phero__in">
+    <nav class="crumbs" aria-label="Kelias"><a href="index.html">Pradžia</a>{{i:caret-right}}<span>Paslaugos</span></nav>
+    <h1 class="h1" data-split>Paslaugos nuo projekto <em>iki pridavimo</em></h1>
+    <p class="lead" data-rv>Atsižvelgdami į užsakovų poreikius, siūlome platų su statybų sektoriumi susijusių paslaugų komplektą: galime atlikti visą ciklą arba tik jums reikalingą dalį.</p>
+    <div class="phero__meta" data-rv><div><b>9</b><span>paslaugų kryptys</span></div><div><b>iki 10 kV</b><span>elektros tinklų eksploatavimas</span></div><div><b>iki 10 MW</b><span>šilumos gamybos sistemos</span></div></div>
+  </div>
+  <span class="phero__ghost" aria-hidden="true">Paslaugos</span>
+</section>
+
+<!-- Elementor: Nav Menu (inkarai) su sticky -->
+<div class="scope">
+<nav class="jump" data-jump aria-label="Paslaugų sąrašas"><div class="wrap jump__in">{{gen:svc_jump}}</div></nav>
+
+<!-- Elementor šablonas: lipni medijos kolona (position: sticky) + Icon List. Kiekviena paslauga – atskiras inkaras (#projektavimas ir t. t.) -->
+<div class="wrap svlist">
+{{gen:svc_sections}}
+</div>
+</div>
+
+{{> cta}}

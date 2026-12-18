@@ -1,0 +1,37 @@
+<!--meta {"title": "Projektai – VT Statyba", "description": "Įgyvendinti ir vykdomi UAB „VT statyba“ projektai: mokyklos, ligoninės, daugiabučiai, ministerijų ir geležinkelio objektai, kultūros paveldas.", "page": "projektai", "bodyclass": "has-hero", "scripts": "<script src=\"assets/js/pages.js\"></script>"}-->
+
+<section class="phero on-dark">
+  <div class="phero__media" data-phero>{{vid:hero-statyba}}</div>
+  <div class="wrap phero__in">
+    <nav class="crumbs" aria-label="Kelias"><a href="index.html">Pradžia</a>{{i:caret-right}}<span>Projektai</span></nav>
+    <h1 class="h1" data-split>Statome tai, kuo <em>naudojasi visi</em></h1>
+    <p class="lead" data-rv>Mokyklos ir darželiai, ligoninės, daugiabučiai, ministerijų pastatai, geležinkelio stotis ir kultūros paveldas. Spustelėkite projektą – pamatysite užsakovą, vietą ir darbų pobūdį.</p>
+    <div class="phero__meta" data-rv><div><b>28</b><span>objektai sąraše</span></div><div><b>2</b><span>įgyvendinami</span></div><div><b>6</b><span>objektų sritys</span></div></div>
+  </div>
+  <span class="phero__ghost" aria-hidden="true">Projektai</span>
+</section>
+
+<!-- XStore: Portfolio (filtrai pagal kategoriją) + Elementor Nav. Būsena: Įgyvendinami / Įgyvendinti (originalios svetainės „tipai“) -->
+<div class="scope">
+<div class="flt">
+  <div class="wrap flt__in">
+    <div class="flt__cats" role="group" aria-label="Sritis"><span class="flt__lbl">Sritis</span>
+{{gen:filters}}
+    </div>
+    <div class="flt__st" role="group" aria-label="Būsena"><span class="flt__lbl">Būsena</span>
+      <button type="button" class="flt__b is-on" data-f-st="all" aria-pressed="true">Visi</button>
+      <button type="button" class="flt__b" data-f-st="igyvendinami" aria-pressed="false">Įgyvendinami</button>
+      <button type="button" class="flt__b" data-f-st="igyvendinti" aria-pressed="false">Įgyvendinti</button>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <p class="flt__count" style="padding-top:28px" aria-live="polite">Rodoma projektų: <b data-f-count>28</b></p>
+  <div class="pgrid" data-pgrid>
+{{gen:pgrid}}
+  </div>
+</div>
+</div>
+
+{{> cta}}
