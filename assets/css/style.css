@@ -671,8 +671,8 @@ a.tb__a:hover{color:#fff}
 .ftr__info a{text-decoration:none}
 .ftr__info a:hover{color:var(--blue-l)}
 .ftr__req{font-size:.86rem;color:rgba(255,255,255,.5)}
-.ftr__word{overflow:hidden;border-top:1px solid var(--line-l);padding-top:clamp(14px,2vw,26px)}
-.ftr__w{display:block;font-size:clamp(3rem,17.5vw,19.4rem);line-height:.8;font-weight:850;font-stretch:var(--cond);text-transform:uppercase;letter-spacing:-.01em;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.22);background:linear-gradient(90deg,var(--blue) 0%,var(--blue) 50%,transparent 50%) 100% 0/200% 100% no-repeat;-webkit-background-clip:text;background-clip:text;transition:background-position 1.8s var(--ease-io)}
+.ftr__word{container-type:inline-size;overflow:hidden;border-top:1px solid var(--line-l);padding-top:clamp(14px,2vw,26px)}
+.ftr__w{display:block;font-size:min(17vw,16.6rem);font-size:19.1cqw;line-height:.8;font-weight:850;font-stretch:var(--cond);text-transform:uppercase;letter-spacing:-.01em;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.22);background:linear-gradient(90deg,var(--blue) 0%,var(--blue) 50%,transparent 50%) 100% 0/200% 100% no-repeat;-webkit-background-clip:text;background-clip:text;transition:background-position 1.8s var(--ease-io)}
 .ftr__w.is-in{background-position:0 0}
 .ftr__bottom{display:flex;justify-content:space-between;gap:16px 30px;flex-wrap:wrap;padding-block:26px 30px;font-size:.84rem;color:rgba(255,255,255,.5)}
 .ftr__links-inline{display:flex;gap:22px;align-items:center}
@@ -1008,7 +1008,7 @@ a.cc:hover small,a.cc:hover span{color:rgba(255,255,255,.66)}
 /* mygtukas „į viršų“ neuždengia poraštės eilutės */
 .ftr__bottom{padding-right:84px}
 .totop{bottom:calc(22px + env(safe-area-inset-bottom,0px))}
-@media (max-width:600px){.totop{width:44px;height:44px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px))}.ftr__bottom{padding-right:0;padding-bottom:70px}.ftr__w{font-size:15vw}}
+@media (max-width:600px){.totop{width:44px;height:44px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px))}.ftr__bottom{padding-right:0;padding-bottom:70px}}
 /* lipnios juostos tik savo turinio ribose */
 .scope{position:relative}
 .jump a{padding:9px 11px;font-size:.86rem}
@@ -1071,4 +1071,47 @@ a.cc:hover small,a.cc:hover span{color:rgba(255,255,255,.66)}
   .hero__t .hl>span{display:inline;transform:none!important;transition:none}
   .is-ready .hero__t.is-on,.is-static .hero__t.is-on,.is-reduced .hero__t.is-on{opacity:1;transform:none}
   .hero__t.is-out{opacity:0;transform:translateY(-14px);transition:opacity .6s var(--ease),transform .7s var(--ease),visibility 0s linear .7s}
+}
+
+/* ---------- prieš darbus ir po jų ---------- */
+.bas__h{margin:18px 0 clamp(30px,3.6vw,54px)}
+.ba{position:relative;aspect-ratio:16/8.4;border-radius:var(--r-lg);overflow:hidden;background:var(--paper-2);--p:50%;touch-action:pan-y}
+.ba__s{position:absolute;inset:0;opacity:0;transition:opacity .6s}.ba__s.is-on{opacity:1}
+.ba img{position:absolute;inset:0;width:100%;height:100%}.ba__b{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.ba__h{position:absolute;top:0;bottom:0;left:var(--p);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
+.ba__h .ic{position:absolute;top:50%;left:50%;width:64px;height:64px;max-width:none;margin:-32px 0 0 -32px;padding:18px;border-radius:50%;background:#fff;color:var(--ink);transition:transform .35s var(--ease)}
+.ba:hover .ba__h .ic{transform:scale(1.12)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;-webkit-appearance:none;appearance:none}
+.ba input::-webkit-slider-thumb{-webkit-appearance:none;width:64px;height:900px}
+.ba:has(input:focus-visible){outline:3px solid var(--blue);outline-offset:4px}
+.ba__l{position:absolute;top:22px;padding:8px 14px;border-radius:var(--r);background:#fff;color:var(--ink);font-size:.82rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;pointer-events:none}
+.ba__l--a{left:22px}.ba__l--b{right:22px}
+.ba__n{display:flex;flex-wrap:wrap;gap:6px 38px;margin-top:24px}
+.ba__n button{padding:8px 0;font-size:clamp(1.15rem,1.6vw,1.45rem);font-weight:760;font-stretch:var(--cond);text-transform:uppercase;line-height:1.2;color:rgba(13,18,23,.55);text-align:left;box-shadow:0 3px 0 transparent;transition:color .3s,box-shadow .3s}
+.ba__n button:hover,.ba__n [aria-pressed=true]{color:var(--ink)}.ba__n [aria-pressed=true]{box-shadow:0 3px 0 var(--blue)}
+
+/* ---------- mozaika, kuri priartėja iki viso ekrano ---------- */
+.zm{position:relative;height:280vh;background:var(--paper)}
+.zm__p{position:sticky;top:0;height:100vh;overflow:hidden}
+.zm__l{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.zm__i{position:relative;width:25vw;height:25vh;border-radius:var(--r-lg);overflow:hidden}.zm__i img{width:100%;height:100%}
+.zm__i0{width:100vw;height:100vh;border-radius:40px}
+.zm__i1{top:-31vh;left:5vw;width:34vw;height:31vh}
+.zm__i2{top:-11vh;left:-25vw;width:20vw;height:46vh}
+.zm__i3{top:-2vh;left:27.5vw;height:27vh}
+.zm__i4{top:29vh;left:5vw;width:20vw;height:26vh}
+.zm__i5{top:28vh;left:-22vw;width:28vw;height:27vh}
+.zm__i6{top:24vh;left:25vw;width:15vw;height:20vh}
+.zm__x{position:absolute;inset:0;z-index:2;display:flex;align-items:flex-end;padding-bottom:clamp(44px,6vw,90px);background:linear-gradient(0deg,rgba(13,18,23,.84),rgba(13,18,23,.14) 75%);opacity:0;visibility:hidden;transition:opacity .6s,visibility .6s}
+.zm__x.is-in{opacity:1;visibility:visible}
+.zm__x .h2{max-width:17em;margin-bottom:28px}
+.is-static .zm,.is-reduced .zm,.no-js .zm{height:auto}
+.is-static .zm__p,.is-reduced .zm__p,.no-js .zm__p{position:relative;height:80vh}
+:is(.is-static,.is-reduced,.no-js) .zm__l:not(:first-child){display:none}
+:is(.is-static,.is-reduced,.no-js) .zm__i0{width:100%;height:100%;border-radius:0}
+:is(.is-static,.is-reduced,.no-js) .zm__x{opacity:1;visibility:visible}
+@media (max-width:900px){
+  .ba{aspect-ratio:4/3.6}.ba__h .ic{width:52px;height:52px;margin:-26px 0 0 -26px;padding:14px}.ba__n{display:grid;gap:2px;justify-items:start}
+  .zm__i1{top:-33vh;left:23vw;width:44vw;height:24vh}.zm__i2{top:-30vh;left:-25vw;width:42vw;height:30vh}
+  .zm__i4{top:31vh;left:24vw;width:42vw;height:27vh}.zm__i5{top:33vh;left:-24vw;width:44vw;height:22vh}.zm__i3,.zm__i6{display:none}
 }

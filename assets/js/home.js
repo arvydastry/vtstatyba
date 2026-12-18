@@ -145,4 +145,33 @@
       gsap.fromTo(dim, { opacity: 0 }, { opacity: 0.42, ease: 'none', scrollTrigger: { trigger: next, start: 'top 85%', end: 'top 30%', scrub: true } });
     });
   }
+
+  /* ---------- prieš darbus ir po jų: slankiklis, pirmą kartą pats parodo skirtumą ---------- */
+  var ba = $('[data-ba]');
+  if (ba) {
+    var rng = $('input', ba), baT = $$('[data-ba-t]'), baS = $$('[data-ba-s]', ba), touched = false;
+    var setP = function (v) { ba.style.setProperty('--p', v + '%'); };
+    var sweep = function () {
+      if (!MOTION) { setP(50); rng.value = 50; return; }
+      var o = { v: 96 }; setP(96);
+      gsap.to(o, { v: 50, duration: 1.7, ease: 'power3.inOut', onUpdate: function () { if (!touched) { setP(o.v); rng.value = o.v; } } });
+    };
+    rng.addEventListener('input', function () { touched = true; setP(rng.value); });
+    baT.forEach(function (b, i) { b.addEventListener('click', function () {
+      baT.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      baS.forEach(function (s, k) { s.classList.toggle('is-on', k === i); });
+      touched = false; sweep();
+    }); });
+    if (MOTION) ST.create({ trigger: ba, start: 'top 62%', once: true, onEnter: sweep });
+  }
+
+  /* ---------- mozaika: slenkant centrinė nuotrauka priartėja iki viso ekrano (juda tik vaizdai, tekstas tik atsiranda) ---------- */
+  var zm = $('[data-zm]');
+  if (zm && MOTION) {
+    var zx = $('[data-zm-x]', zm), K = [1, 5, 6, 5, 6, 8, 9];
+    var ztl = gsap.timeline({ scrollTrigger: { trigger: zm, start: 'top top', end: 'bottom bottom', scrub: true, onUpdate: function (s) { zx.classList.toggle('is-in', s.progress > 0.74); } } });
+    $$('[data-zm-l]', zm).forEach(function (l, i) { ztl.fromTo(l, { scale: i ? 1 : 0.25 }, { scale: K[i], ease: 'power1.in', duration: 0.8 }, 0); });
+    ztl.fromTo('.zm__i0', { borderRadius: 40 }, { borderRadius: 0, ease: 'power1.in', duration: 0.8 }, 0);
+    ztl.to({}, { duration: 0.2 });
+  }
 })();

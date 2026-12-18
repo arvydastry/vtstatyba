@@ -42,7 +42,7 @@ Turinys paimtas iš dabartinės <https://www.vtstatyba.lt/> (WordPress, „Codel
 |---|---|
 | Spalvos | originalios vtstatyba.lt mėlynos: `#1B9AD6` akcentams ir `#0B76AC` mygtukams bei nuorodoms šviesiame fone (baltas tekstas atitinka WCAG AA). Grafitas `#0D1217`, betono pilka `#EEEFEC`, signalinė geltona `#F2B705` tik slėptuvių „pavojaus juostai“ ir žymai „Nauja“ |
 | Šriftas | **Archivo** (kintamas plotis ir storis, lietuviški rašmenys): antraštės siauros (`font-stretch` 78 %) ir didžiosiomis raidėmis, kaip statybų ženklinimas; tekstas įprasto pločio |
-| Logotipas | originali svetainė turi tik tekstinį pavadinimą, todėl demo ženklas sukurtas naujai: santvara (viršutinė juosta, dvi įstrižainės ir statramstis), kurioje matomos raidės **V** ir **T**. **Tai pasiūlymas, ne įmonės logotipas.** |
+| Logotipas | demo rodo laikiną santvaros ženklą su raidėmis V ir T. **Įmonė turi savo logotipą** (pilka T, mėlyna V skydo formoje), jis yra vtstatyba.lt faviconuose (`safari-pinned-tab.svg`). Prieš rodant klientui pakeisti |
 | Forma | maži kampai (3–10 px), stačiakampiai mygtukai su užpildymu iš kairės, besisukančiu tekstu ir „išskrendančia“ rodykle |
 | Hero | trijų video skaidrių slaideris (statybvietė iš drono, fasado modernizacija, gelžbetonis), eigos juostos, stabdymo mygtukas |
 
@@ -56,6 +56,8 @@ Turinys paimtas iš dabartinės <https://www.vtstatyba.lt/> (WordPress, „Codel
 - **Paslaugos:** 9 kortelės, užvedus paleidžiamas video, šviesos dėmė seka pelę, kampų žymės prasiplečia, išsiskleidžia darbų sąrašas.
 - **Slėptuvės:** video fonas su paralaksu, izometrinis modulio brėžinys (240 × 300 × 215 cm) nusipiešia: briaunos, durys, matmenų linijos.
 - **Projektai:** sekcija prisegama ir slenka į šoną, nuotraukos kortelėse juda priešinga kryptimi; telefone braukiama. Spustelėjus – peržiūra modale (rodyklės ir klaviatūra).
+- **Prieš darbus ir po jų:** slankiklis su trimis objektais (Trakų gimnazija, Pagirių darželis, vagonų cechas). Nuotraukos tikros, iš vtstatyba.lt, darytos iš tos pačios vietos ir apkarpytos, kad sutaptų (`tools/objektai.py`).
+- **Mozaika:** septynios tikrų objektų nuotraukos, centrinė slenkant priartėja iki viso ekrano.
 - **Kodėl VT Statyba:** kortelės užsikloja viena ant kitos (`position: sticky`), apatinė patamsėja.
 - **Procesas:** linija pildosi slenkant, žingsniai užsidega.
 - **Sertifikatai:** 3D pakreipimas su blizgesiu. **Naujienos:** priartėjimas ir pabraukimas.
@@ -106,6 +108,8 @@ Kiekviena sekcija šablonuose turi komentarą su XStore arba Elementor atitikmen
 | Slėptuvių blokas ir brėžinys | Sekcija su fono video + HTML/SVG | Brėžinio animacija: CSS |
 | Horizontali projektų juosta | XStore Posts/Portfolio Carousel | Prisegimas ir slinkimas į šoną: child temos GSAP ScrollTrigger |
 | Projektų puslapis su filtrais | XStore Portfolio (kategorijos) arba projektų įrašų tipas | Kad klientas galėtų pats pridėti projektą |
+| Prieš darbus ir po jų | Image Comparison (Before / After) | Pradinis parodymas: child temos GSAP |
+| Mozaika | Elementor konteineris su nuotraukomis | Priartėjimas: child temos GSAP |
 | „Kodėl VT Statyba?“ | Elementor konteineriai su sticky | Patamsėjimas: child temos GSAP |
 | Procesas, istorija | XStore Vertical Timeline / Icon List | Linijos pildymas: child temos GSAP |
 | Sertifikatai | Image Box | Pakreipimas: child temos JS. Galima pridėti PDF peržiūrą |
@@ -116,7 +120,7 @@ Kiekviena sekcija šablonuose turi komentarą su XStore arba Elementor atitikmen
 
 ## Ką reikia patvirtinti su klientu
 
-- **Logotipas:** ar tinka pasiūlytas santvaros ženklas, ar turite savo (vektorinį) logotipą.
+- **Logotipas:** įdėti tikrąjį (žr. lentelę aukščiau), paprašyti originalaus vektorinio failo.
 - **Projektai:** sąrašas paimtas iš svetainės (be datų). Ar „įgyvendinami“ (Trakų gimnazija, sporto centras Kauno g. 43) vis dar vykdomi? Ar yra naujesnių objektų? Tikros objektų nuotraukos (senoje svetainėje yra 1280 px nuotraukų) atrodytų daug stipriau už Pexels.
 - **Techninė priežiūra:** originale „Informacija ruošiama“; demo sąrašą parašiau pats pagal įprastą techninės priežiūros turinį, puslapyje tai pažymėta geltona pastaba.
 - **Pasenę teisiniai terminai originale:** „priduodant pastatus valstybinei statybų komisijai“ (komisijos nebėra nuo 2017 m.) pakeista į „užbaigiant statybą (statybos užbaigimo procedūrai)“; projektavimo sąraše „400 kV“ patikslinta į „iki 400 kV“, kaip specialiųjų darbų sąraše.
