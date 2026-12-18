@@ -556,13 +556,13 @@
     if (list) projList = list.indexOf(id) < 0 ? Object.keys(PROJ) : list;
     var i = projList.indexOf(id), n = projList.length;
     var row = function (k, v) { return v ? '<div><dt>' + k + '</dt><dd>' + esc(v) + '</dd></div>' : ''; };
-    VT.modal('<article class="pm"><div class="pm__media"><img src="assets/img/photos/' + p.photo + '.webp" alt="' + esc(p.alt) + '"></div>' +
+    VT.modal('<article class="pm"><div class="pm__media"><img src="' + p.photo + '" alt="' + esc(p.title) + '"></div>' +
       '<div class="pm__body"><div class="pm__tags"><span class="tag">' + esc(p.cat) + '</span><span class="tag ' + (p.status === 'Įgyvendinamas' ? 'tag--live' : 'tag--done') + '">' + esc(p.status) + '</span></div>' +
       '<h2 class="pm__t" id="mdl-title">' + esc(p.title) + '</h2><p class="pm__full">' + esc(p.full) + '</p>' +
       '<dl class="pm__dl">' + row('Užsakovas', p.client) + row('Vieta', p.place) + row('Darbai', p.work) + row('Būsena', p.status) + '</dl>' +
       '<div class="pm__nav"><a class="btn btn--blue btn--sm" href="kontaktai.html#forma" data-quote><span class="btn__t" data-t="Panašus objektas?"><span>Panašus objektas?</span></span><span class="btn__i"><svg class="ic" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span></a>' +
       (n > 1 ? '<div class="pm__arrows"><button type="button" data-pm-go="-1" aria-label="Ankstesnis projektas"><svg class="ic" aria-hidden="true"><use href="#i-arrow-left"/></svg></button><button type="button" data-pm-go="1" aria-label="Kitas projektas"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button></div>' : '') + '</div>' +
-      '<p class="pm__note"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg>Demo: nuotrauka asociatyvi (Pexels). Tikroje svetainėje – objekto nuotraukų galerija.</p></div></article>');
+      '</div></article>');
     mdl.__pid = id;
   };
   if (mdl) mdl.addEventListener('click', function (e) {

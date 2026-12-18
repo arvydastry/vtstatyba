@@ -19,6 +19,7 @@ SRC = ROOT / 'src'
 SITE = json.loads((SRC / 'data/site.json').read_text('utf-8'))
 MEDIA = json.loads((SRC / 'data/media.json').read_text('utf-8')) if (SRC / 'data/media.json').exists() else {'photos': [], 'videos': []}
 ALT = {p['file']: p.get('alt', '') for p in MEDIA.get('photos', [])}
+ALT.update({f'{p["id"]}-{i}': p['title'] for p in SITE['projects'] for i in range(1, 6)})       # tikros objektu nuotraukos
 E = html.escape
 CATS = {c['key']: c['label'] for c in SITE['categories']}
 STATUS = {'igyvendinami': 'Įgyvendinamas', 'igyvendinti': 'Įgyvendintas'}
@@ -37,11 +38,27 @@ def partial(name):
     raise SystemExit(f'nera dalies: {name}')
 
 
+def webp_w(f):
+    """WebP plotis is failo antrastes (VP8 arba VP8X)."""
+    h = f.read_bytes()[:30]
+    return int.from_bytes(h[24:27], 'little') + 1 if h[12:16] == b'VP8X' else int.from_bytes(h[26:28], 'little') & 0x3fff
+
+
+def photo(slot):
+    """Kelias be pletinio: tikros objektu nuotraukos guli img/objektai, asociatyvios (Pexels) img/photos."""
+    o = f'assets/img/objektai/{slot}'
+    return o if (ROOT / f'{o}.webp').exists() else f'assets/img/photos/{slot}'
+
+
 def img(slot, alt=None, sm=False, cls='', lazy=True, sizes=None):
     """Nuotrauka su dviem dydziais (pilnas iki 1800 px ir -sm 820 px)."""
     a = E(ALT.get(slot, '') if alt is None else alt)
-    src = f'assets/img/photos/{slot}{"-sm" if sm else ""}.webp'
-    srcset = f' srcset="assets/img/photos/{slot}-sm.webp 820w, assets/img/photos/{slot}.webp 1800w" sizes="{sizes}"' if sizes else ''
+    p = photo(slot)
+    src = f'{p}{"-sm" if sm else ""}.webp'
+    srcset = ''
+    if sizes:
+        w = [webp_w(ROOT / f'{p}{x}.webp') for x in ('-sm', '')]
+        srcset = f' srcset="{p}-sm.webp {w[0]}w, {p}.webp {w[1]}w" sizes="{sizes}"' if w[0] < w[1] else ''
     return (f'<img{" class=" + chr(34) + cls + chr(34) if cls else ""} src="{src}"{srcset} alt="{a}"'
             f'{" loading=" + chr(34) + "lazy" + chr(34) if lazy else ""} decoding="async">')
 
@@ -178,7 +195,7 @@ def gen_hprojects(_=None):
     for i, p in enumerate(feat):
         st = f'<span class="tag tag--live">{icon("hourglass-medium")}Įgyvendinamas</span>' if p['status'] == 'igyvendinami' else ''
         out.append(f'''<article class="hp" data-hp {proj_attrs(p)} tabindex="0" role="button" aria-label="{E(p['title'])}" data-cursor="Peržiūrėti">
-  <div class="hp__media"><div class="hp__img" data-hp-img>{img(p['photo'], sizes='(max-width: 820px) 86vw, 46vw')}</div></div>
+  <div class="hp__media"><div class="hp__img" data-hp-img>{img(p['photo'], alt=p['title'], sizes='(max-width: 820px) 86vw, 46vw')}</div></div>
   <div class="hp__meta"><span class="hp__n num">{i + 1:02d}</span><span class="tag">{E(CATS[p['cat']])}</span>{st}</div>
   <h3 class="hp__t">{E(p['title'])}</h3>
   <p class="hp__c">{icon('map-pin')}{E(p['place'])}</p>
@@ -193,7 +210,7 @@ def gen_clients(_=None):
 
 def gen_kin(_=None):
     words = SITE['marquee']
-    items = ''.join(f'<span class="kin__w{" kin__w--o" if i % 2 else ""}">{E(w)}</span><span class="kin__sep" aria-hidden="true"><svg viewBox="0 0 44 44"><path d="M8 12H36M8 12L22 34L36 12M22 12V34"/></svg></span>' for i, w in enumerate(words))
+    items = ''.join(f'<span class="kin__w{" kin__w--o" if i % 2 else ""}">{E(w)}</span><span class="kin__sep" aria-hidden="true">{icon("vt")}</span>' for i, w in enumerate(words))
     return f'<div class="kin__g">{items}</div><div class="kin__g" aria-hidden="true">{items}</div>'
 
 
@@ -297,7 +314,7 @@ def gen_pgrid(_=None):
         st = f'<span class="tag tag--live">{icon("hourglass-medium")}Įgyvendinamas</span>' if live else f'<span class="tag tag--done">{icon("check")}Įgyvendintas</span>'
         client = f'<p class="pc__cl">{icon("buildings")}{E(p["client"])}</p>' if p['client'] else ''
         out.append(f'''<article class="pc" data-pc {proj_attrs(p)} tabindex="0" role="button" aria-label="{E(p['title'])}" data-cursor="Peržiūrėti" style="--i:{i}">
-  <div class="pc__media">{img(p['photo'], sm=True)}<span class="pc__corners" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="pc__zoom">{icon('arrows-out-simple')}</span></div>
+  <div class="pc__media">{img(p['photo'], alt=p['title'], sm=True)}<span class="pc__corners" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="pc__zoom">{icon('arrows-out-simple')}</span></div>
   <div class="pc__meta"><span class="tag">{E(CATS[p['cat']])}</span>{st}</div>
   <h3 class="pc__t">{E(p['title'])}</h3>
   <p class="pc__pl">{icon('map-pin')}{E(p['place'])}</p>
@@ -308,8 +325,7 @@ def gen_pgrid(_=None):
 
 def gen_projects_json(_=None):
     data = {p['id']: {'title': p['title'], 'full': p['full'], 'client': p['client'], 'place': p['place'],
-                      'cat': CATS[p['cat']], 'status': STATUS[p['status']], 'work': p['work'], 'photo': p['photo'],
-                      'alt': ALT.get(p['photo'], '')} for p in SITE['projects']}
+                      'cat': CATS[p['cat']], 'status': STATUS[p['status']], 'work': p['work'], 'photo': photo(p['photo']) + '.webp'} for p in SITE['projects']}
     return '<script type="application/json" id="projects-data">' + json.dumps(data, ensure_ascii=False).replace('</', '<\\/') + '</script>'
 
 
@@ -406,7 +422,7 @@ def versioned(page_html):
 
 def check_media(page_html, name):
     miss = sorted({m for m in re.findall(r'(?<![\w-])(?:src|data-src|poster)="(assets/(?:img|video)/[^"?#]+)"', page_html) if not (ROOT / m).exists()}
-                  | {m for m in re.findall(r'(assets/img/photos/[\w-]+\.webp) \d+w', page_html) if not (ROOT / m).exists()})
+                  | {m for m in re.findall(r'(assets/img/(?:photos|objektai)/[\w-]+\.webp) \d+w', page_html) if not (ROOT / m).exists()})
     if miss:
         print(f'  {name}: truksta {len(miss)} failu, pvz. {miss[:4]}')
 

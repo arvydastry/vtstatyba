@@ -2,7 +2,7 @@
 
 Statinė HTML/CSS/JS demonstracinė versija naujai **UAB „VT statyba“** svetainei. Galutinė platforma: **WordPress + XStore** (Elementor). Demo skirtas parodyti dizainą ir judesį, turinio valdymo nėra: formos niekur nesiunčia, kalbų jungiklis ir teisiniai puslapiai rodo pranešimą.
 
-Turinys paimtas iš dabartinės <https://www.vtstatyba.lt/> (WordPress, „Codelab“ tema): visi puslapiai, 9 paslaugos, 28 projektai su užsakovais ir vietomis, 5 naujienos, rekvizitai ir kontaktai. Nuotraukos ir video: **Pexels** (sąrašas `docs/pexels-credits.md`).
+Turinys paimtas iš dabartinės <https://www.vtstatyba.lt/> (WordPress, „Codelab“ tema): visi puslapiai, 9 paslaugos, 28 projektai su užsakovais ir vietomis, 5 naujienos, rekvizitai ir kontaktai. Visų 28 objektų nuotraukos tikros, iš vtstatyba.lt (`assets/img/objektai`). Fono video ir nuotaikos nuotraukos: **Pexels** (sąrašas `docs/pexels-credits.md`).
 
 ## Peržiūra
 
@@ -42,7 +42,7 @@ Turinys paimtas iš dabartinės <https://www.vtstatyba.lt/> (WordPress, „Codel
 |---|---|
 | Spalvos | originalios vtstatyba.lt mėlynos: `#1B9AD6` akcentams ir `#0B76AC` mygtukams bei nuorodoms šviesiame fone (baltas tekstas atitinka WCAG AA). Grafitas `#0D1217`, betono pilka `#EEEFEC`, signalinė geltona `#F2B705` tik slėptuvių „pavojaus juostai“ ir žymai „Nauja“ |
 | Šriftas | **Archivo** (kintamas plotis ir storis, lietuviški rašmenys): antraštės siauros (`font-stretch` 78 %) ir didžiosiomis raidėmis, kaip statybų ženklinimas; tekstas įprasto pločio |
-| Logotipas | demo rodo laikiną santvaros ženklą su raidėmis V ir T. **Įmonė turi savo logotipą** (pilka T, mėlyna V skydo formoje), jis yra vtstatyba.lt faviconuose (`safari-pinned-tab.svg`). Prieš rodant klientui pakeisti |
+| Logotipas | tikrasis įmonės ženklas (pilka T, mėlyna V) iš vtstatyba.lt favicono (`safari-pinned-tab.svg`). Spalvos `#C3C4C6` ir `#1B9AD6`. Užrašas „VT Statyba“ šalia ženklo surinktas svetainės šriftu |
 | Forma | maži kampai (3–10 px), stačiakampiai mygtukai su užpildymu iš kairės, besisukančiu tekstu ir „išskrendančia“ rodykle |
 | Hero | trijų video skaidrių slaideris (statybvietė iš drono, fasado modernizacija, gelžbetonis), eigos juostos, stabdymo mygtukas |
 
@@ -120,8 +120,8 @@ Kiekviena sekcija šablonuose turi komentarą su XStore arba Elementor atitikmen
 
 ## Ką reikia patvirtinti su klientu
 
-- **Logotipas:** įdėti tikrąjį (žr. lentelę aukščiau), paprašyti originalaus vektorinio failo.
-- **Projektai:** sąrašas paimtas iš svetainės (be datų). Ar „įgyvendinami“ (Trakų gimnazija, sporto centras Kauno g. 43) vis dar vykdomi? Ar yra naujesnių objektų? Tikros objektų nuotraukos (senoje svetainėje yra 1280 px nuotraukų) atrodytų daug stipriau už Pexels.
+- **Logotipas:** ženklas tikras, bet paimtas iš favicono. Paprašyti originalaus vektorinio failo ir patvirtinti, ar užrašas šalia ženklo turi savo šriftą.
+- **Projektai:** sąrašas paimtas iš svetainės (be datų). Ar „įgyvendinami“ (Trakų gimnazija, sporto centras Kauno g. 43) vis dar vykdomi? Ar yra naujesnių objektų? Kortelėse rodoma po vieną tikrą nuotrauką, iš viso jų yra 1–5 kiekvienam objektui. Silpniausios: stoties laiptai (tik 698 px pločio) ir Naujosios Vilnios kultūros centras (tik vėdinimo įranga), paprašyti geresnių.
 - **Techninė priežiūra:** originale „Informacija ruošiama“; demo sąrašą parašiau pats pagal įprastą techninės priežiūros turinį, puslapyje tai pažymėta geltona pastaba.
 - **Pasenę teisiniai terminai originale:** „priduodant pastatus valstybinei statybų komisijai“ (komisijos nebėra nuo 2017 m.) pakeista į „užbaigiant statybą (statybos užbaigimo procedūrai)“; projektavimo sąraše „400 kV“ patikslinta į „iki 400 kV“, kaip specialiųjų darbų sąraše.
 - **Nakvynės namai:** originalo laukelyje „Vieta“ nurodytas užsakovo adresas (Vilkpėdės g. 12), demo rodo darbų vietą iš pavadinimo (A. Kojelavičiaus g. 50).
@@ -144,4 +144,4 @@ Kiekviena sekcija šablonuose turi komentarą su XStore arba Elementor atitikmen
 - Išimti `noindex`, pridėti privatumo politiką ir slapukų pranešimą.
 - Prijungti formas (Contact Form 7 arba WPForms) ir SMTP.
 - Išlaikyti senus adresus (`/apie-mus`, `/paslaugos/...`, `/projektai/...`, `/naujienos/...`, `/kontaktai`) arba nukreipimus, kad nenukentėtų paieška.
-- Pakeisti Pexels mediją tikra, kur įmanoma.
+- Pakeisti likusią Pexels mediją (fono video, paslaugos, „Apie mus“) tikra, kur įmanoma.
