@@ -287,7 +287,7 @@ a.tb__a:hover{color:#fff}
 .hero__dot::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1.5px solid var(--blue);animation:ping 2.4s var(--ease) infinite}
 @keyframes ping{0%{transform:scale(.4);opacity:1}80%,100%{transform:scale(1.6);opacity:0}}
 .hero__titles{display:grid}
-.hero__t{grid-area:1/1;font-size:clamp(2.7rem,5.4vw,7rem);line-height:1.1;font-weight:820;letter-spacing:-.012em;color:#fff;pointer-events:none}
+.hero__t{grid-area:1/1;font-size:clamp(2.7rem,5.4vw,5.6rem);line-height:1.1;font-weight:820;letter-spacing:-.012em;color:#fff;pointer-events:none}
 .hero__t .hl{display:block;overflow:hidden;overflow:clip;overflow-clip-margin:.28em;padding-bottom:.02em}
 .hero__t .hl>span{display:block;transform:translateY(135%);transition:transform 1.05s var(--ease-o)}
 .hero__t{visibility:hidden}
